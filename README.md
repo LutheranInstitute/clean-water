@@ -47,3 +47,13 @@ Local law and competent local technical review govern the actual installation. T
 
 **Own individually. Operate collectively. Prosper together.**  
 #opensourceware · mobility☂️foundation · HUMAN://ROOT
+
+### NLL · El Bordo integrated campus (proposal v0.1)
+
+- [Especificación funcional de la sede](docs/sede/ESPECIFICACIONES-v0.1.md) · agua, envases retornables, conservación de alimentos, respaldo eléctrico, NLLac y R&D.
+- [Registro de alcance y puertas de aceptación](pilot/sede-v0.1.json) · G0 parcial; G1–G5 HOLD.
+- [Inventario y mediciones pendientes](templates/sede/field-inventory.csv) · blank field sheet; no personal/child data.
+- [Cold-chain and energy research lanes](docs/sede/LABORATORIOS.md) · proposed specifications, not operating procedures.
+- [Zacapa.ai classroom handoff candidate](handoff/zacapa-ai/CURRICULUM-OPTIONAL.md) · separate publication approval required.
+
+The earlier vortex and AguaClara Gate A0 evidence remains unchanged. This integrated proposal confers no authority to operate, sell, purchase or claim potability or food safety. It is not a construction drawing or a regulatory approval.

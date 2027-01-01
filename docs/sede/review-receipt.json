@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "scope": "documentary arithmetic and blank-field integrity only",
+  "prior_study_commit": "a6b7321e318561dac39ac033a8ef1b2f475e4a80",
+  "checks": 10,
+  "authority_granted": "none",
+  "public_release": false,
+  "files": {
+    "README.md": "c2ae96f677830e0cfc6da9f284aed3aa821f32135cf29dee83b02784991dd131",
+    "docs/sede/ESPECIFICACIONES-v0.1.md": "3cfbbd5e4e16af7986c4938655d44922c6475994bb99684c6aecea75d6e8a8b8",
+    "docs/sede/LABORATORIOS.md": "3f2c3c1808b035ef2ddee9125c585df468efc9a7a6d971fb61e2381929d473e0",
+    "handoff/zacapa-ai/CURRICULUM-OPTIONAL.md": "b73dd559d8ebdc639ab7a0de2cd6b48f82f6b5652fb8fbaf77be771ca7f707bc",
+    "pilot/sede-v0.1.json": "d26b71cac02191883c5a8496eea94c03392474aaa4d06e8142f29fb4a0b35d99",
+    "templates/sede/field-inventory.csv": "9a0f61dc45086f872e40e306de1b06baeffb658d98e949f3222795da1a89fb18"
+  },
+  "stop_reason": "field measurements and approvals missing"
+}
