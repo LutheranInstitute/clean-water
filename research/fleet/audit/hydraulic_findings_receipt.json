@@ -1,0 +1,26 @@
+{
+  "schema": "osw.clean-water.hydraulic-findings-audit/0.1",
+  "checks": {
+    "physchem_source_matches_pinned": true,
+    "lfom_source_matches_pinned": true,
+    "friction_low_matches_laminar": true,
+    "friction_high_matches_swamee_jain": true,
+    "friction_step_reproduced": true,
+    "first_row_reported_minus_one": true,
+    "first_row_prior_zero": true,
+    "first_row_current_nonzero": true,
+    "inclusive_first_row_error_reproduced": true
+  },
+  "passed": 9,
+  "total": 9,
+  "diagnostics_not_validations": {
+    "jump_percent": 65.01240536041874,
+    "lfom_reported_first_row_relative": -1.0,
+    "lfom_inclusive_first_row_relative": 0.018454277619677217
+  },
+  "initial_probe_outcome": "8/9 with overly strict 1e-10 relative tolerance for independently quadrature-computed small normalized error; observed discrepancy 1.1033728131e-7 on target-flow scale. Revised check uses pre-existing lane aperture-flow relative bound 5e-6 on normalized flow. Initial receipt retained.",
+  "interpretation": "Diagnostic of implementation discontinuity and likely reporting omission; check intended diagnostic semantics with maintainer. No indication of measured flow or actual hardware.",
+  "potability": "unverified",
+  "authority_granted": "none",
+  "empirical_validation": false
+}

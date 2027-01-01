@@ -1,0 +1,98 @@
+{
+  "schema": "osw.clean-water.fleet/0.1",
+  "date": "2027-01-01",
+  "upstream_revision": "9bfaaa4e33550382e060ff0e467d9794faea76c8",
+  "scope": "bounded mathematical/software research; no whole-plant or physical validation",
+  "five_lane_results": {
+    "hydraulics": {
+      "passed": 101,
+      "total": 101,
+      "scope": "synthetic educational correlations and numerical quadrature only; no full Navier-Stokes, physical verification, system or water treatment design",
+      "receipt": "hydraulics/receipt.json"
+    },
+    "flocculation": {
+      "passed": 54,
+      "total": 54,
+      "scope": "synthetic equation consistency only; no concentrations, dosing, geometry selection, physical validation or installation",
+      "receipt": "flocculation/receipt.json"
+    },
+    "sedimentation": {
+      "passed": 125,
+      "total": 125,
+      "scope": "synthetic no-coagulant limiting-case floc creeping-drag; not empirical or treatment design",
+      "receipt": "sedimentation/receipt.json"
+    },
+    "filtration": {
+      "passed": 51,
+      "total": 51,
+      "scope": "Synthetic algebraic fixed-bed hydraulic consistency only; no media recommendation, full CFD, filter design or contaminant evidence",
+      "receipt": "filtration/receipt.json"
+    },
+    "field": {
+      "passed": 29,
+      "total": 29,
+      "scope": "local synthetic evidence-routing assertions and cited field research; not a real water test",
+      "receipt": "field/receipt.json"
+    }
+  },
+  "five_lane_passed": 360,
+  "five_lane_total": 360,
+  "math_and_scope_guard_checks": 331,
+  "field_routing_checks": 29,
+  "independent_same_runtime_lane_rerun": 360,
+  "audit_results": {
+    "gravity_receipt": {
+      "passed": 86,
+      "total": 86
+    },
+    "composition_receipt": {
+      "passed": 9,
+      "total": 9
+    },
+    "hydraulic_findings_receipt": {
+      "passed": 9,
+      "total": 9
+    },
+    "lanes_receipt": {
+      "passed": 27,
+      "total": 27
+    }
+  },
+  "audit_assertions_passed": 131,
+  "audit_assertions_total": 131,
+  "initial_hydraulic_diagnostic": {
+    "passed": 8,
+    "total": 9,
+    "receipt": "audit/hydraulic_findings_initial_receipt.json",
+    "initial_preserved": true
+  },
+  "root_structure_probe": {
+    "passed": 7,
+    "total": 7,
+    "note": "reproduces known negative findings"
+  },
+  "selected_existing_upstream_tests": {
+    "tests_passed": 449,
+    "subtests_passed": 263,
+    "warnings": 3,
+    "excluded_files": 2
+  },
+  "prior_gravity_benchmark": {
+    "passed": 23,
+    "total": 23,
+    "receipt": "../benchmark/receipt.json",
+    "counted_separately": true
+  },
+  "go": "educational mathematical and sourceware checks only",
+  "hold": [
+    "complete plant integration",
+    "physical site measurements",
+    "empirical removal and disinfection validation",
+    "local standards and qualified review",
+    "equipment selection and operation",
+    "potability",
+    "public release"
+  ],
+  "authority_granted": "none",
+  "potability": "unverified"
+}

@@ -1,0 +1,45 @@
+{
+  "scope": "software structural observations; passes mean reproducible findings, not healthy or validated plant",
+  "source_revision_expected": "9bfaaa4e33550382e060ff0e467d9794faea76c8",
+  "source_hashes": {
+    "Plant": "4d229291cc4152883054314a64611eb767db0cee60b0ad06cf0f7727eacd1ce5",
+    "Filter": "37fc5914b90a24763214c97f63b66d3b2bbc1f3d9e79a2773c8abc3d58158801",
+    "EntTankFloc": "92b4e95705d0cbde31e4e49e681cf1674e1729ea5027c7bff312283980713712"
+  },
+  "observed": {
+    "plant_children": [
+      "EntTankFloc",
+      "Sedimentor"
+    ],
+    "entrance_children": [
+      "EntranceTank",
+      "Flocculator",
+      "LFOM"
+    ],
+    "sediment_children": [
+      "SedimentationTank",
+      "SedimentationChannel"
+    ],
+    "default_cdc_attribute": false,
+    "default_filter_attribute": false,
+    "filter_property_result": {
+      "n_tanks": "DimensionalityError",
+      "flow_rate_per_tank": "DimensionalityError"
+    }
+  },
+  "checks": {
+    "actual_plant_composition_recorded": true,
+    "actual_entrance_composition_recorded": true,
+    "actual_sediment_composition_recorded": true,
+    "missing_default_cdc_observed": true,
+    "missing_default_filter_observed": true,
+    "filter_n_tanks_dimensional_error_reproduced": true,
+    "filter_flow_per_tank_dimensional_error_reproduced": true
+  },
+  "passed": 7,
+  "total": 7,
+  "python": "3.12.16",
+  "full_plant_ready": false,
+  "authority_granted": "none",
+  "potability": "unverified"
+}

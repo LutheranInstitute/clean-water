@@ -1,0 +1,108 @@
+{
+  "schema": "osw.clean-water.sources/0.1",
+  "observed_on": "2027-01-01",
+  "status": "reference_registry_only",
+  "authority_granted": "none",
+  "upstream_bytes_imported": false,
+  "sources": [
+    {
+      "id": "aguaclara",
+      "kind": "source_code",
+      "url": "https://github.com/AguaClara-Reach/aguaclara",
+      "revision": "9bfaaa4e33550382e060ff0e467d9794faea76c8",
+      "license": "MIT",
+      "use": "Research/design reference for gravity-powered treatment, subject to qualified site review."
+    },
+    {
+      "id": "honduras-field",
+      "kind": "peer_reviewed_field_study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6159558/",
+      "year": 2018,
+      "license": "link only; verify rights before copying",
+      "use": "Compare seasonal and downstream performance; treatment output alone does not establish safety at taps."
+    },
+    {
+      "id": "epanet",
+      "kind": "source_code",
+      "url": "https://github.com/OpenWaterAnalytics/EPANET",
+      "revision": "b5ccb496bdb6141786b885d52d89ea8e5b23f4f5",
+      "license": "MIT",
+      "use": "Proposed digital twin of measured pipe network, storage, and pump."
+    },
+    {
+      "id": "watertap",
+      "kind": "source_code",
+      "url": "https://github.com/watertap-org/watertap",
+      "revision": "dabc1edbc93115f7aa901a7fea27bcefb65c4894",
+      "license": "See upstream LICENSE.md and COPYRIGHT.md; review additional terms before redistribution",
+      "use": "Compare candidate treatment trains, energy and lifecycle costs."
+    },
+    {
+      "id": "epa-tdb",
+      "kind": "scientific_database",
+      "url": "https://tdb.epa.gov/tdb/home",
+      "license": "link only; distinguish federal materials from cited publications",
+      "use": "Contaminant-specific treatment evidence and limitations."
+    },
+    {
+      "id": "cawst",
+      "kind": "training_manual",
+      "url": "https://washresources.cawst.org/es/resources/b6be2637/biosand-filter-construction-manual",
+      "license": "link only; verify specific manual's reuse terms",
+      "use": "Spanish biosand training; not a universal solution or validated El Bordo design."
+    },
+    {
+      "id": "who-small",
+      "kind": "public_health_guidance",
+      "url": "https://www.who.int/publications/i/item/9789240088740",
+      "license": "WHO publication policy CC BY-NC-SA 3.0 IGO; verify publication notice and third-party rights",
+      "use": "Water safety planning and sanitary inspections."
+    },
+    {
+      "id": "who-evaluations",
+      "kind": "laboratory_evaluations",
+      "url": "https://www.who.int/publications/i/item/9789240112124",
+      "license": "WHO publication policy CC BY-NC-SA 3.0 IGO; verify publication notice and third-party rights",
+      "use": "Independent microbial performance evidence, not product endorsement or local approval."
+    },
+    {
+      "id": "turbidimeter",
+      "kind": "peer_reviewed_hardware_research",
+      "url": "https://doi.org/10.3390/s140407142",
+      "year": 2014,
+      "license": "link only; verify article, supplemental designs and code terms separately",
+      "use": "Educational turbidity monitoring; calibration and comparison required, not potability testing."
+    },
+    {
+      "id": "schauberger",
+      "kind": "historical_inspiration",
+      "url": "https://pks.or.at/en/viktorschauberger/",
+      "license": "link only",
+      "use": "Historical curiosity about fluid motion; not validated treatment claims."
+    },
+    {
+      "id": "openai-navier-stokes",
+      "kind": "mathematical_research_claim",
+      "url": "https://openai.com/index/navier-stokes-solution/",
+      "date": "2026-09-08",
+      "license": "link only for article",
+      "use": "Published analytic proof of finite-time breakdown for particular forced incompressible flows; not a real-water treatment claim."
+    },
+    {
+      "id": "lean-certificates",
+      "kind": "formal_proof_source",
+      "url": "https://github.com/openai/NavierStokesAndEuler",
+      "revision": "f9e8bc5b38b6e212696e8a30e3e91517af887bbd",
+      "license": "Apache-2.0",
+      "use": "Explore formal mathematical verification. Not independently built or verified by this project."
+    },
+    {
+      "id": "clay-review",
+      "kind": "institutional_status",
+      "url": "https://www.claymath.org/news/millennium-prize-problems-update-2/",
+      "date": "2026-12-23",
+      "license": "link only",
+      "use": "Distinguish mathematical announcement and formalization from independent broad acceptance or prize adjudication."
+    }
+  ]
+}

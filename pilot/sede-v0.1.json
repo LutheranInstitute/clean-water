@@ -1,0 +1,51 @@
+{
+  "schema": "osw.sede.proposal/0.1",
+  "status": "PROPOSED",
+  "site": "NLL · El Bordo, Zacapa",
+  "as_of": "2027-01-01",
+  "basis": "principal_reported_not_independently_inspected",
+  "specification": "docs/sede/ESPECIFICACIONES-v0.1.md",
+  "baseline": {
+    "cistern": {"status": "reported_existing", "capacity_l": null},
+    "tank": {"status": "reported_installing", "capacity_l": null},
+    "hydropneumatic_pump": {"status": "reported_existing", "power_kw": null, "startup_kw": null},
+    "filtration": {"status": "reported_not_installed"},
+    "water_source": null,
+    "water_quality_verified": false,
+    "refrigeration": {"status": "proposed", "equipment": null},
+    "power_outages": {"status": "reported", "duration_hours": null, "frequency": null}
+  },
+  "laboratories": {
+    "clean_water": {"status": "research_only", "study_commit": "a6b7321e318561dac39ac033a8ef1b2f475e4a80"},
+    "cold_chain": {"status": "proposed", "food_distribution_authorized": false},
+    "energy": {"status": "proposed", "installation_authorized": false}
+  },
+  "member_portal": {"status": "proposed", "enrollment_automatic": false, "payment_authority_from_id": false},
+  "economics": {
+    "status": "illustrative_not_measured",
+    "families": 200,
+    "refills_per_family_month": 8,
+    "liters_per_refill": 18.9,
+    "sales_days_per_month": 26,
+    "net_revenue_per_refill_gtq": 8,
+    "variable_cost_per_refill_gtq": 2,
+    "fixed_cost_month_gtq": 7000,
+    "refills_month": 1600,
+    "liters_sold_month": 30240,
+    "operating_surplus_gtq_month": 2600,
+    "break_even_refills_month": 1167,
+    "break_even_families": 146,
+    "deposits_are_revenue": false,
+    "taxes_capital_recovery_included": false
+  },
+  "gates": {
+    "G0": "PARTIAL_FIELD_MEASUREMENTS_MISSING",
+    "G1": "HOLD",
+    "G2": "HOLD",
+    "G3": "HOLD",
+    "G4": "HOLD",
+    "G5": "HOLD"
+  },
+  "authority_granted": "none",
+  "public_release_authorized": false
+}

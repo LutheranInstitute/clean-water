@@ -1,0 +1,45 @@
+{
+  "schema": "osw.clean-water.audit-composition/0.1",
+  "scope": "pinned source composition and two known runtime exceptions only",
+  "checks": {
+    "parent_only_two_assembled_children": true,
+    "entrance_children_no_cdc": true,
+    "sedimentor_children": true,
+    "plant_no_cdc_attr": true,
+    "plant_no_filter_attr": true,
+    "entrance_no_cdc_attr": true,
+    "filter_n_tanks_current_exception_reproduced": true,
+    "filter_flow_rate_per_tank_current_exception_reproduced": true,
+    "tank_property_called_like_method_in_source": true
+  },
+  "passed": 9,
+  "total": 9,
+  "tree": {
+    "Plant": [
+      "EntTankFloc",
+      "Sedimentor"
+    ],
+    "EntTankFloc": [
+      "EntranceTank",
+      "Flocculator",
+      "LFOM"
+    ],
+    "Sedimentor": [
+      "SedimentationTank",
+      "SedimentationChannel"
+    ]
+  },
+  "filter_exception_classes": {
+    "n_tanks": "DimensionalityError",
+    "flow_rate_per_tank": "DimensionalityError"
+  },
+  "source_sha256": {
+    "plant.py": "4d229291cc4152883054314a64611eb767db0cee60b0ad06cf0f7727eacd1ce5",
+    "ent_floc.py": "92b4e95705d0cbde31e4e49e681cf1674e1729ea5027c7bff312283980713712",
+    "filter.py": "37fc5914b90a24763214c97f63b66d3b2bbc1f3d9e79a2773c8abc3d58158801"
+  },
+  "composition_result": "HOLD full-plant computational integration claim; unsupported components absent from assembly and filter properties fail",
+  "authority_granted": "none",
+  "empirical_validation": false,
+  "potability": "unverified"
+}

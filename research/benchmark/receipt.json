@@ -1,0 +1,237 @@
+{
+  "schema": "osw.clean-water.gravity-benchmark/0.1",
+  "scope": "synthetic steady fully developed laminar circular pipe; numerical verification only",
+  "upstream_url": "https://github.com/AguaClara-Reach/aguaclara/tree/9bfaaa4e33550382e060ff0e467d9794faea76c8",
+  "upstream_expected_revision": "9bfaaa4e33550382e060ff0e467d9794faea76c8",
+  "upstream_api": "aguaclara.core.physchem.flow_hagen",
+  "upstream_physchem_sha256": "68f63f3f87f5cf3b48348af32f62decfaee12247742c3ed52c1e41151802cedf",
+  "upstream_physchem_hash_matches": true,
+  "benchmark_sha256": "36653177af57e6e430ae9f3565a27f60dbe9401892c9c1905e93794536c9cada",
+  "versions": {
+    "python": "3.12.16",
+    "aguaclara": "0.4.0",
+    "numpy": "2.3.5",
+    "pint": "0.26.2",
+    "scipy": "1.17.0"
+  },
+  "limits": {
+    "max_re": 1000,
+    "max_final_flow_relative_error": 0.0002,
+    "max_relative_equation_residual": 1e-08,
+    "min_convergence_order": 1.85
+  },
+  "records": [
+    {
+      "case": {
+        "id": "A",
+        "diameter_m": 0.005,
+        "head_m": 0.015,
+        "length_m": 2,
+        "nu_m2_s": 1e-06
+      },
+      "gravity_m_s2": 9.80665,
+      "aguaclara_m3_s": 1.1282409520139042e-06,
+      "reynolds": 287.30419921875,
+      "meshes": [
+        {
+          "cells": 8,
+          "flow_m3_s": 1.1458697168891205e-06,
+          "flow_relative_error": 0.01562499999999913,
+          "profile_max_relative_error": 0.003921568627451083,
+          "relative_equation_residual": 2.8253673632083688e-15,
+          "positive_velocity": true
+        },
+        {
+          "cells": 16,
+          "flow_m3_s": 1.132648143232705e-06,
+          "flow_relative_error": 0.0039062499999968263,
+          "profile_max_relative_error": 0.0009775171065492506,
+          "relative_equation_residual": 8.440438265966085e-15,
+          "positive_velocity": true,
+          "observed_flow_order": 2.0000000000010916
+        },
+        {
+          "cells": 32,
+          "flow_m3_s": 1.1293427498186015e-06,
+          "flow_relative_error": 0.0009765624999966727,
+          "profile_max_relative_error": 0.00024420024420016473,
+          "relative_equation_residual": 2.761021522638405e-14,
+          "positive_velocity": true,
+          "observed_flow_order": 2.0000000000037437
+        },
+        {
+          "cells": 64,
+          "flow_m3_s": 1.1285164014650664e-06,
+          "flow_relative_error": 0.00024414062498837608,
+          "profile_max_relative_error": 6.103888176751708e-05,
+          "relative_equation_residual": 1.6464704983407352e-13,
+          "positive_velocity": true,
+          "observed_flow_order": 2.0000000000637734
+        },
+        {
+          "cells": 128,
+          "flow_m3_s": 1.1283098143766619e-06,
+          "flow_relative_error": 6.103515621795533e-05,
+          "profile_max_relative_error": 1.5259021896436725e-05,
+          "relative_equation_residual": 6.553118041806641e-13,
+          "positive_velocity": true,
+          "observed_flow_order": 2.000000000688755
+        }
+      ],
+      "checks": {
+        "laminar_scope": true,
+        "monotone_mesh_convergence": true,
+        "second_order_flow_convergence": true,
+        "final_flow_agreement": true,
+        "final_profile_agreement": true,
+        "equation_residual": true,
+        "velocity_positive": true
+      }
+    },
+    {
+      "case": {
+        "id": "B",
+        "diameter_m": 0.01,
+        "head_m": 0.006,
+        "length_m": 5,
+        "nu_m2_s": 1e-06
+      },
+      "gravity_m_s2": 9.80665,
+      "aguaclara_m3_s": 2.8882968371555947e-06,
+      "reynolds": 367.749375,
+      "meshes": [
+        {
+          "cells": 8,
+          "flow_m3_s": 2.93342647523615e-06,
+          "flow_relative_error": 0.015624999999999705,
+          "profile_max_relative_error": 0.003921568627451068,
+          "relative_equation_residual": 9.597035880463206e-16,
+          "positive_velocity": true
+        },
+        {
+          "cells": 16,
+          "flow_m3_s": 2.899579246675726e-06,
+          "flow_relative_error": 0.00390624999999736,
+          "profile_max_relative_error": 0.0009775171065492625,
+          "relative_equation_residual": 8.637332292416876e-15,
+          "positive_velocity": true,
+          "observed_flow_order": 2.0000000000009477
+        },
+        {
+          "cells": 32,
+          "flow_m3_s": 2.891117439535621e-06,
+          "flow_relative_error": 0.0009765624999970306,
+          "profile_max_relative_error": 0.0002442002442001656,
+          "relative_equation_residual": 2.111347893701905e-14,
+          "positive_velocity": true,
+          "observed_flow_order": 2.000000000003412
+        },
+        {
+          "cells": 64,
+          "flow_m3_s": 2.889001987750571e-06,
+          "flow_relative_error": 0.0002441406249888101,
+          "profile_max_relative_error": 6.10388817675101e-05,
+          "relative_equation_residual": 1.0437343274091172e-13,
+          "positive_velocity": true,
+          "observed_flow_order": 2.0000000000617373
+        },
+        {
+          "cells": 128,
+          "flow_m3_s": 2.8884731248042543e-06,
+          "flow_relative_error": 6.1035156217949466e-05,
+          "profile_max_relative_error": 1.525902189643501e-05,
+          "relative_equation_residual": 5.408663609620092e-13,
+          "positive_velocity": true,
+          "observed_flow_order": 2.000000000691458
+        }
+      ],
+      "checks": {
+        "laminar_scope": true,
+        "monotone_mesh_convergence": true,
+        "second_order_flow_convergence": true,
+        "final_flow_agreement": true,
+        "final_profile_agreement": true,
+        "equation_residual": true,
+        "velocity_positive": true
+      }
+    },
+    {
+      "case": {
+        "id": "C",
+        "diameter_m": 0.02,
+        "head_m": 0.002,
+        "length_m": 10,
+        "nu_m2_s": 1e-06
+      },
+      "gravity_m_s2": 9.80665,
+      "aguaclara_m3_s": 7.702124899081586e-06,
+      "reynolds": 490.33250000000004,
+      "meshes": [
+        {
+          "cells": 8,
+          "flow_m3_s": 7.822470600629733e-06,
+          "flow_relative_error": 0.015624999999999556,
+          "profile_max_relative_error": 0.003921568627451097,
+          "relative_equation_residual": 2.591199687725066e-15,
+          "positive_velocity": true
+        },
+        {
+          "cells": 16,
+          "flow_m3_s": 7.732211324468603e-06,
+          "flow_relative_error": 0.0039062499999973598,
+          "profile_max_relative_error": 0.0009775171065492655,
+          "relative_equation_residual": 1.0239418120849041e-14,
+          "positive_velocity": true,
+          "observed_flow_order": 2.000000000000934
+        },
+        {
+          "cells": 32,
+          "flow_m3_s": 7.70964650542832e-06,
+          "flow_relative_error": 0.0009765624999965906,
+          "profile_max_relative_error": 0.00024420024420017297,
+          "relative_equation_residual": 3.934784710989914e-14,
+          "positive_velocity": true,
+          "observed_flow_order": 2.0000000000040616
+        },
+        {
+          "cells": 64,
+          "flow_m3_s": 7.70400530066819e-06,
+          "flow_relative_error": 0.0002441406249888101,
+          "profile_max_relative_error": 6.103888176751674e-05,
+          "relative_equation_residual": 1.50847267910084e-13,
+          "positive_velocity": true,
+          "observed_flow_order": 2.0000000000610876
+        },
+        {
+          "cells": 128,
+          "flow_m3_s": 7.702594999478012e-06,
+          "flow_relative_error": 6.103515621794946e-05,
+          "profile_max_relative_error": 1.5259021896435752e-05,
+          "relative_equation_residual": 8.25119273110881e-13,
+          "positive_velocity": true,
+          "observed_flow_order": 2.0000000006914584
+        }
+      ],
+      "checks": {
+        "laminar_scope": true,
+        "monotone_mesh_convergence": true,
+        "second_order_flow_convergence": true,
+        "final_flow_agreement": true,
+        "final_profile_agreement": true,
+        "equation_residual": true,
+        "velocity_positive": true
+      }
+    }
+  ],
+  "invalid_cases_rejected": [
+    true,
+    true
+  ],
+  "passed": 23,
+  "total": 23,
+  "empirical_validation": false,
+  "full_3d_cfd": false,
+  "particle_settling_tested": false,
+  "potability": "unverified",
+  "authority_granted": "none"
+}

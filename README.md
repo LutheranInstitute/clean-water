@@ -32,6 +32,8 @@ Do not assume that a filter, clear water, an installed pump, or a completed chec
 - [Field checklist and acceptance gates](docs/field-checklist.md)
 - [Blank sampling log](templates/water-samples.csv)
 - [Agent handoff](AGENTS.md)
+- [🌪️ Research lane: from curiosity to evidence](research/README.md)
+- [Scientific source registry, including pinned code revisions](research/sources.json)
 
 The goal is a reusable, forkable learning resource. Site-specific measurements and authorization must be established independently by each community. Do not publish identifying household or child data, credentials, precise private locations or unredacted lab reports. Publication and license choice await the principal's review.
 
@@ -45,3 +47,13 @@ Local law and competent local technical review govern the actual installation. T
 
 **Own individually. Operate collectively. Prosper together.**  
 #opensourceware · mobility☂️foundation · HUMAN://ROOT
+
+### NLL · El Bordo integrated campus (proposal v0.1)
+
+- [Especificación funcional de la sede](docs/sede/ESPECIFICACIONES-v0.1.md) · agua, envases retornables, conservación de alimentos, respaldo eléctrico, NLLac y R&D.
+- [Registro de alcance y puertas de aceptación](pilot/sede-v0.1.json) · G0 parcial; G1–G5 HOLD.
+- [Inventario y mediciones pendientes](templates/sede/field-inventory.csv) · blank field sheet; no personal/child data.
+- [Cold-chain and energy research lanes](docs/sede/LABORATORIOS.md) · proposed specifications, not operating procedures.
+- [Zacapa.ai classroom handoff candidate](handoff/zacapa-ai/CURRICULUM-OPTIONAL.md) · separate publication approval required.
+
+The earlier vortex and AguaClara Gate A0 evidence remains unchanged. This integrated proposal confers no authority to operate, sell, purchase or claim potability or food safety. It is not a construction drawing or a regulatory approval.

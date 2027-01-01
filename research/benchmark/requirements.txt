@@ -1,0 +1,9 @@
+# Observed direct runtime dependency versions (Python 3.12.16); not a complete hash lock.
+aguaclara @ https://codeload.github.com/AguaClara-Reach/aguaclara/zip/9bfaaa4e33550382e060ff0e467d9794faea76c8#sha256=5e1118f4ab8ada4645368f201f803a45ba3f9f2a985555be450f00bd25db9ee3
+numpy==2.3.5
+scipy==1.17.0
+pint==0.26.2
+matplotlib==3.10.8
+pandas==2.2.3
+urllib3==2.8.1
+onshape_client==1.6.3
