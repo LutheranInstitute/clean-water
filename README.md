@@ -1,0 +1,47 @@
+# 💧 OSW://clean-water
+## Nurturing Little Lives · El Bordo, Zacapa, Guatemala · 2027
+
+**Clean water. Local knowledge. Human agency.**  
+Agua segura. Conocimiento local. Capacidad comunitaria.
+
+A source-first pilot to document, improve and eventually teach a locally maintainable water system. The starting point is the NLL sede in El Bordo. The repository is a planning and evidence record, not a certified engineering design or a declaration that the water is potable.
+
+### Baseline — 2027-01-01
+Reported by the principal; not independently inspected.
+
+| Component | Status |
+| --- | --- |
+| Cistern (cisterna) | Existing |
+| Water tank (tinaco/depósito) | Installation underway |
+| Hydropneumatic pump (bomba hidroneumática) | Existing |
+| Filtration | Not installed |
+| Source, capacities, pressure, exact pipe layout | Not yet documented |
+| Drinking-water quality | Unverified |
+
+### First milestone
+1. Establish source, demand, actual plumbing route, tank/cistern condition and sampling points.
+2. Arrange source/stored-water testing and sanitary inspection with a competent local water specialist and laboratory; confirm applicable Guatemalan drinking-water requirements.
+3. With those results, compare treatment options, costs, local spares, maintenance and operator training.
+4. Obtain human approval before acquisition or installation. Qualified personnel validate the design, commissioning and treated-water results before declaring water safe to drink.
+5. Document operations, maintenance, corrective actions and teach-back. Re-test according to the local risk-based monitoring plan.
+
+Do not assume that a filter, clear water, an installed pump, or a completed checklist proves potability. No treatment equipment is selected, no purchase approved, and no water declared potable by this repository.
+
+### Sourceware
+- [Baseline record](pilot/el-bordo.json)
+- [Field checklist and acceptance gates](docs/field-checklist.md)
+- [Blank sampling log](templates/water-samples.csv)
+- [Agent handoff](AGENTS.md)
+
+The goal is a reusable, forkable learning resource. Site-specific measurements and authorization must be established independently by each community. Do not publish identifying household or child data, credentials, precise private locations or unredacted lab reports. Publication and license choice await the principal's review.
+
+### References
+- [WHO: Guidelines for drinking-water quality, small water supplies (2024)](https://www.who.int/publications/i/item/9789240088740)
+- [WHO: Sanitary inspection packages (2024)](https://www.who.int/publications/i/item/9789240089006/)
+- [WHO: Drinking-water quality guidelines, fourth edition with addenda (2026)](https://www.who.int/publications/i/item/9789240121225)
+- [CDC: Home water treatment systems](https://www.cdc.gov/drinking-water/about/about-home-water-treatment-systems.html)
+
+Local law and competent local technical review govern the actual installation. These are planning references, not evidence of compliance.
+
+**Own individually. Operate collectively. Prosper together.**  
+#opensourceware · mobility☂️foundation · HUMAN://ROOT
