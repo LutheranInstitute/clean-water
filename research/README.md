@@ -43,3 +43,7 @@ A smooth idealized steady rotation in a plane, in normalized dimensionless coord
 See the [machine-readable source registry](sources.json); upstream revisions are observed references, not installed dependencies. No material has been imported; preserve separate licenses, attribution and third-party rights. WHO adaptations generally require noncommercial/share-alike terms ([policy](https://www.who.int/about/policies/publishing/copyright)). No publication or license assignment authorized.
 
 **Observe · Simulate · Measure · Verify · Teach.** 
+
+## Benchmark 01 · Gravity-driven flow
+
+[Run the actual pinned AguaClara flow function against our finite-volume reduced Navier–Stokes solver](benchmark/README.md). Three synthetic laminar cases, five meshes, 23/23 local checks; no measured El Bordo inputs, particle settling, full 3-D CFD or potability evidence.
