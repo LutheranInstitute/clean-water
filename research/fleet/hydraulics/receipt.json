@@ -1,0 +1,954 @@
+{
+  "schema": "osw.clean-water.hydraulics-study/0.1",
+  "scope": "synthetic educational correlations and numerical quadrature only; no full Navier-Stokes, physical verification, system or water treatment design",
+  "upstream_revision": "9bfaaa4e33550382e060ff0e467d9794faea76c8",
+  "source_physchem_sha256": 0.29214618573891005,
+  "script_sha256": "dfdd163bb8a81a967858d55d1e0f866b4d83214d24ab4e8ae312ee6521b709d7",
+  "versions": {
+    "python": "3.12.16",
+    "aguaclara": "0.4.0",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pint": "0.26.2"
+  },
+  "checks": [
+    {
+      "name": "Re=50,eps/D=0.0001 Reynolds",
+      "observed": 50.0,
+      "reference": 50.0,
+      "error": 0.0,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=50,eps/D=0.0001 Darcy friction vs laminar identity",
+      "observed": 1.28,
+      "reference": 1.28,
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=50,eps/D=0.0001 major loss",
+      "observed": 4.894637822294055e-10,
+      "reference": 4.894637822294055e-10,
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=50,eps/D=0.0001 minor loss",
+      "observed": 1.2746452662224101e-10,
+      "reference": 1.2746452662224101e-10,
+      "error": 0.0,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=50,eps/D=0.0001 composite loss",
+      "observed": 6.169283088516464e-10,
+      "reference": 6.169283088516464e-10,
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=50,eps/D=0.0001 inverse total-head flow",
+      "observed": 3.928774979246225e-05,
+      "reference": 3.9269908169872414e-05,
+      "error": 0.000454333188472326,
+      "tolerance": 0.015,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=300,eps/D=0.0001 Reynolds",
+      "observed": 300.0,
+      "reference": 300.0,
+      "error": 0.0,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=300,eps/D=0.0001 Darcy friction vs laminar identity",
+      "observed": 0.21333333333333335,
+      "reference": 0.21333333333333335,
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=300,eps/D=0.0001 major loss",
+      "observed": 2.936782693376433e-09,
+      "reference": 2.936782693376433e-09,
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=300,eps/D=0.0001 minor loss",
+      "observed": 4.588722958400676e-09,
+      "reference": 4.588722958400677e-09,
+      "error": 1.8026379453540333e-16,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=300,eps/D=0.0001 composite loss",
+      "observed": 7.52550565177711e-09,
+      "reference": 7.52550565177711e-09,
+      "error": 0.0,
+      "tolerance": 1e-10,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=300,eps/D=0.0001 inverse total-head flow",
+      "observed": 0.00023492380857930654,
+      "reference": 0.00023561944901923445,
+      "error": 0.002952389723443963,
+      "tolerance": 0.015,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=1000,eps/D=0.0001 Reynolds",
+      "observed": 1000.0000000000001,
+      "reference": 1000.0000000000001,
+      "error": 0.0,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=1000,eps/D=0.0001 Darcy friction vs laminar identity",
+      "observed": 0.06399999999999999,
+      "reference": 0.064,
+      "error": 2.1684043449710089e-16,
+      "tolerance": 1e-10,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=1000,eps/D=0.0001 major loss",
+      "observed": 9.78927564458811e-09,
+      "reference": 9.789275644588111e-09,
+      "error": 1.6899730737694058e-16,
+      "tolerance": 1e-10,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=1000,eps/D=0.0001 minor loss",
+      "observed": 5.0985810648896426e-08,
+      "reference": 5.098581064889641e-08,
+      "error": 2.5957986413098076e-16,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=1000,eps/D=0.0001 composite loss",
+      "observed": 6.077508629348454e-08,
+      "reference": 6.077508629348452e-08,
+      "error": 2.1776834239176238e-16,
+      "tolerance": 1e-10,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=1000,eps/D=0.0001 inverse total-head flow",
+      "observed": 0.0007819109264344996,
+      "reference": 0.0007853981633974483,
+      "error": 0.004440088003088515,
+      "tolerance": 0.015,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=10000,eps/D=0.0 Reynolds",
+      "observed": 10000.000000000002,
+      "reference": 10000.0,
+      "error": 1.8189894035458566e-16,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=10000,eps/D=0.0 Darcy friction vs implicit Colebrook correlation",
+      "observed": 0.030972096533322144,
+      "reference": 0.03088295035348769,
+      "error": 0.0028865823638636627,
+      "tolerance": 0.04,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=10000,eps/D=0.0 major loss",
+      "observed": 4.7374123477419127e-07,
+      "reference": 4.7237767770065765e-07,
+      "error": 0.002886582363863728,
+      "tolerance": 0.04,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=10000,eps/D=0.0 minor loss",
+      "observed": 5.098581064889642e-06,
+      "reference": 5.098581064889642e-06,
+      "error": 0.0,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=10000,eps/D=0.0 composite loss",
+      "observed": 5.572322299663833e-06,
+      "reference": 5.570958742590299e-06,
+      "error": 0.00024476165352102904,
+      "tolerance": 0.04,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=10000,eps/D=0.0 inverse total-head flow",
+      "observed": 0.00787151628302044,
+      "reference": 0.007853981633974483,
+      "error": 0.002232580856836541,
+      "tolerance": 0.015,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=10000,eps/D=0.0 inverse major head (implicit Colebrook reference)",
+      "observed": 0.007853981633974483,
+      "reference": 0.007853981633974483,
+      "error": 0.0,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=10000,eps/D=0.001 Reynolds",
+      "observed": 10000.000000000002,
+      "reference": 10000.0,
+      "error": 1.8189894035458566e-16,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=10000,eps/D=0.001 Darcy friction vs implicit Colebrook correlation",
+      "observed": 0.03266534531791185,
+      "reference": 0.03238180636309272,
+      "error": 0.008756119150360028,
+      "tolerance": 0.04,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=10000,eps/D=0.001 major loss",
+      "observed": 4.996407333479607e-07,
+      "reference": 4.953037943093624e-07,
+      "error": 0.00875611915036024,
+      "tolerance": 0.04,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=10000,eps/D=0.001 minor loss",
+      "observed": 5.098581064889642e-06,
+      "reference": 5.098581064889642e-06,
+      "error": 0.0,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=10000,eps/D=0.001 composite loss",
+      "observed": 5.598221798237603e-06,
+      "reference": 5.593884859199004e-06,
+      "error": 0.0007753000191748385,
+      "tolerance": 0.04,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=10000,eps/D=0.001 inverse total-head flow",
+      "observed": 0.007890454341697977,
+      "reference": 0.007853981633974483,
+      "error": 0.004643849377711963,
+      "tolerance": 0.015,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=10000,eps/D=0.001 inverse major head (implicit Colebrook reference)",
+      "observed": 0.007853981633974483,
+      "reference": 0.007853981633974483,
+      "error": 0.0,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=100000,eps/D=0.0 Reynolds",
+      "observed": 100000.0,
+      "reference": 100000.0,
+      "error": 0.0,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=100000,eps/D=0.0 Darcy friction vs implicit Colebrook correlation",
+      "observed": 0.017862577892437573,
+      "reference": 0.01798977308427384,
+      "error": 0.007070416688438178,
+      "tolerance": 0.04,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=100000,eps/D=0.0 major loss",
+      "observed": 2.7322140423749553e-05,
+      "reference": 2.7516694922741972e-05,
+      "error": 0.007070416688438256,
+      "tolerance": 0.04,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=100000,eps/D=0.0 minor loss",
+      "observed": 0.0005098581064889641,
+      "reference": 0.0005098581064889641,
+      "error": 0.0,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=100000,eps/D=0.0 composite loss",
+      "observed": 0.0005371802469127136,
+      "reference": 0.0005373748014117061,
+      "error": 0.0003620461891426983,
+      "tolerance": 0.04,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=100000,eps/D=0.0 inverse total-head flow",
+      "observed": 0.07830292366823392,
+      "reference": 0.07853981633974483,
+      "error": 0.0030162111722564096,
+      "tolerance": 0.015,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=100000,eps/D=0.0 inverse major head (implicit Colebrook reference)",
+      "observed": 0.07853981633974483,
+      "reference": 0.07853981633974483,
+      "error": 0.0,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=100000,eps/D=0.001 Reynolds",
+      "observed": 100000.0,
+      "reference": 100000.0,
+      "error": 0.0,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=100000,eps/D=0.001 Darcy friction vs implicit Colebrook correlation",
+      "observed": 0.02234241216395183,
+      "reference": 0.022174535944515072,
+      "error": 0.007570675655031347,
+      "tolerance": 0.04,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=100000,eps/D=0.001 major loss",
+      "observed": 3.417437988092543e-05,
+      "reference": 3.391760072682578e-05,
+      "error": 0.007570675655031252,
+      "tolerance": 0.04,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=100000,eps/D=0.001 minor loss",
+      "observed": 0.0005098581064889641,
+      "reference": 0.0005098581064889641,
+      "error": 0.0,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=100000,eps/D=0.001 composite loss",
+      "observed": 0.0005440324863698895,
+      "reference": 0.0005437757072157899,
+      "error": 0.0004722151995616049,
+      "tolerance": 0.04,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=100000,eps/D=0.001 inverse total-head flow",
+      "observed": 0.0788236371303818,
+      "reference": 0.07853981633974483,
+      "error": 0.0036137185425699804,
+      "tolerance": 0.015,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "Re=100000,eps/D=0.001 inverse major head (implicit Colebrook reference)",
+      "observed": 0.07853981633974481,
+      "reference": 0.07853981633974483,
+      "error": 1.7669748230352872e-16,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=1.0,H/D=-0.7,ratio=0.3",
+      "observed": 0.0,
+      "reference": 0.0,
+      "error": 0.0,
+      "tolerance": 1e-12,
+      "relative": false,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=1.0,H/D=-0.7,ratio=0.85",
+      "observed": 0.0,
+      "reference": 0.0,
+      "error": 0.0,
+      "tolerance": 1e-12,
+      "relative": false,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=1.0,H/D=-0.5,ratio=0.3",
+      "observed": 0.0,
+      "reference": 0.0,
+      "error": 0.0,
+      "tolerance": 1e-12,
+      "relative": false,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=1.0,H/D=-0.5,ratio=0.85",
+      "observed": 0.0,
+      "reference": 0.0,
+      "error": 0.0,
+      "tolerance": 1e-12,
+      "relative": false,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=1.0,H/D=-0.25,ratio=0.3",
+      "observed": 0.0609666825551962,
+      "reference": 0.060966682555196335,
+      "error": 2.1624759401149405e-15,
+      "tolerance": 5e-06,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=1.0,H/D=-0.25,ratio=0.85",
+      "observed": 0.17273893390638925,
+      "reference": 0.1727389339063896,
+      "error": 2.0888312486559177e-15,
+      "tolerance": 5e-06,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=1.0,H/D=0,ratio=0.3",
+      "observed": 0.22512267501863079,
+      "reference": 0.22512267501863104,
+      "error": 1.1096180361218028e-15,
+      "tolerance": 5e-06,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=1.0,H/D=0,ratio=0.85",
+      "observed": 0.6378475792194538,
+      "reference": 0.6378475792194547,
+      "error": 1.3924618492508898e-15,
+      "tolerance": 5e-06,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=1.0,H/D=0.25,ratio=0.3",
+      "observed": 0.45847749844470664,
+      "reference": 0.45847749844470553,
+      "error": 2.4215431038412337e-15,
+      "tolerance": 5e-06,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=1.0,H/D=0.25,ratio=0.85",
+      "observed": 1.2990195789266685,
+      "reference": 1.2990195789266656,
+      "error": 2.2221219070543085e-15,
+      "tolerance": 5e-06,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=1.0,H/D=0.5,ratio=0.3",
+      "observed": 0.7085904882229224,
+      "reference": 0.7085904882229251,
+      "error": 3.917012163857456e-15,
+      "tolerance": 5e-06,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=1.0,H/D=0.5,ratio=0.85",
+      "observed": 2.007673049964947,
+      "reference": 2.0076730499649544,
+      "error": 3.760331677303158e-15,
+      "tolerance": 5e-06,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=1.0,H/D=1,ratio=0.3",
+      "observed": 1.034985452368047,
+      "reference": 1.0349854523680462,
+      "error": 8.581554626376375e-16,
+      "tolerance": 5e-06,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=1.0,H/D=1,ratio=0.85",
+      "observed": 2.932458781709467,
+      "reference": 2.9324587817094643,
+      "error": 9.086351957339692e-16,
+      "tolerance": 5e-06,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=1.0,H/D=10,ratio=0.3",
+      "observed": 3.299533391874748,
+      "reference": 3.299533391874753,
+      "error": 1.4805067044874198e-15,
+      "tolerance": 5e-06,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=1.0,H/D=10,ratio=0.85",
+      "observed": 9.348677943645122,
+      "reference": 9.348677943645134,
+      "error": 1.330080889592976e-15,
+      "tolerance": 5e-06,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=0.25,H/D=-0.7,ratio=0.3",
+      "observed": 0.0,
+      "reference": 0.0,
+      "error": 0.0,
+      "tolerance": 1e-12,
+      "relative": false,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=0.25,H/D=-0.7,ratio=0.85",
+      "observed": 0.0,
+      "reference": 0.0,
+      "error": 0.0,
+      "tolerance": 1e-12,
+      "relative": false,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=0.25,H/D=-0.5,ratio=0.3",
+      "observed": 0.0,
+      "reference": 0.0,
+      "error": 0.0,
+      "tolerance": 1e-12,
+      "relative": false,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=0.25,H/D=-0.5,ratio=0.85",
+      "observed": 0.0,
+      "reference": 0.0,
+      "error": 0.0,
+      "tolerance": 1e-12,
+      "relative": false,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=0.25,H/D=-0.25,ratio=0.3",
+      "observed": 0.0019052088298498813,
+      "reference": 0.0019052088298498855,
+      "error": 2.1624759401149405e-15,
+      "tolerance": 5e-06,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=0.25,H/D=-0.25,ratio=0.85",
+      "observed": 0.005398091684574664,
+      "reference": 0.005398091684574675,
+      "error": 2.0888312486559177e-15,
+      "tolerance": 5e-06,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=0.25,H/D=0,ratio=0.3",
+      "observed": 0.007035083594332212,
+      "reference": 0.00703508359433222,
+      "error": 1.1096180361218028e-15,
+      "tolerance": 5e-06,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=0.25,H/D=0,ratio=0.85",
+      "observed": 0.01993273685060793,
+      "reference": 0.01993273685060796,
+      "error": 1.3924618492508898e-15,
+      "tolerance": 5e-06,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=0.25,H/D=0.25,ratio=0.3",
+      "observed": 0.014327421826397083,
+      "reference": 0.014327421826397048,
+      "error": 2.4215431038412337e-15,
+      "tolerance": 5e-06,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=0.25,H/D=0.25,ratio=0.85",
+      "observed": 0.04059436184145839,
+      "reference": 0.0405943618414583,
+      "error": 2.2221219070543085e-15,
+      "tolerance": 5e-06,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=0.25,H/D=0.5,ratio=0.3",
+      "observed": 0.022143452756966324,
+      "reference": 0.02214345275696641,
+      "error": 3.917012163857456e-15,
+      "tolerance": 5e-06,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=0.25,H/D=0.5,ratio=0.85",
+      "observed": 0.06273978281140459,
+      "reference": 0.06273978281140483,
+      "error": 3.760331677303158e-15,
+      "tolerance": 5e-06,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=0.25,H/D=1,ratio=0.3",
+      "observed": 0.03234329538650147,
+      "reference": 0.03234329538650144,
+      "error": 8.581554626376375e-16,
+      "tolerance": 5e-06,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=0.25,H/D=1,ratio=0.85",
+      "observed": 0.09163933692842084,
+      "reference": 0.09163933692842076,
+      "error": 9.086351957339692e-16,
+      "tolerance": 5e-06,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=0.25,H/D=10,ratio=0.3",
+      "observed": 0.10311041849608588,
+      "reference": 0.10311041849608603,
+      "error": 1.4805067044874198e-15,
+      "tolerance": 5e-06,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "vertical aperture scale=0.25,H/D=10,ratio=0.85",
+      "observed": 0.29214618573891005,
+      "reference": 0.29214618573891044,
+      "error": 1.330080889592976e-15,
+      "tolerance": 5e-06,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "weir flow case 0.2,1.0",
+      "observed": 0.16636793248700305,
+      "reference": 0.16636793248700357,
+      "error": 3.1698172166570962e-15,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "weir inverse head case 0.2,1.0",
+      "observed": 0.20000000000000046,
+      "reference": 0.2,
+      "error": 2.220446049250313e-15,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "weir flow case 0.5,1.5",
+      "observed": 0.9864404930100955,
+      "reference": 0.9864404930100986,
+      "error": 3.1513552930745452e-15,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "weir inverse head case 0.5,1.5",
+      "observed": 0.5000000000000011,
+      "reference": 0.5,
+      "error": 2.220446049250313e-15,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "weir flow case 1.0,0.7",
+      "observed": 1.3020350221096204,
+      "reference": 1.3020350221096249,
+      "error": 3.4107316800935674e-15,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "weir inverse head case 1.0,0.7",
+      "observed": 1.0000000000000022,
+      "reference": 1.0,
+      "error": 2.220446049250313e-15,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "critical depth case 0.02,0.4",
+      "observed": 0.06340737550855959,
+      "reference": 0.06340737550855957,
+      "error": 2.188670907210321e-16,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "critical Froude case 0.02,0.4",
+      "observed": 1.0000000000000002,
+      "reference": 1.0,
+      "error": 2.220446049250313e-16,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "critical depth case 0.7,0.5",
+      "observed": 0.5846713304576819,
+      "reference": 0.5846713304576818,
+      "error": 1.8988839828285608e-16,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "critical Froude case 0.7,0.5",
+      "observed": 1.0,
+      "reference": 1.0,
+      "error": 0.0,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "critical depth case 1.0,1.0",
+      "observed": 0.467189537239305,
+      "reference": 0.467189537239305,
+      "error": 0.0,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "critical Froude case 1.0,1.0",
+      "observed": 1.0,
+      "reference": 1.0,
+      "error": 0.0,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "wet radius W=0.7,h=0.4,open=True",
+      "observed": 0.18666666666666665,
+      "reference": 0.18666666666666665,
+      "error": 0.0,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "wet radius W=0.7,h=0.4,open=False",
+      "observed": 0.12727272727272726,
+      "reference": 0.12727272727272726,
+      "error": 0.0,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "wet radius W=2.0,h=0.3,open=True",
+      "observed": 0.23076923076923075,
+      "reference": 0.23076923076923075,
+      "error": 0.0,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "wet radius W=2.0,h=0.3,open=False",
+      "observed": 0.13043478260869565,
+      "reference": 0.13043478260869565,
+      "error": 0.0,
+      "tolerance": 1e-08,
+      "relative": true,
+      "passed": true
+    },
+    {
+      "name": "reject negative flow",
+      "exception": "ValueError",
+      "passed": true
+    },
+    {
+      "name": "reject zero diameter",
+      "exception": "ValueError",
+      "passed": true
+    },
+    {
+      "name": "reject negative roughness",
+      "exception": "ValueError",
+      "passed": true
+    },
+    {
+      "name": "reject negative local loss coefficient",
+      "exception": "ValueError",
+      "passed": true
+    },
+    {
+      "name": "reject zero weir width",
+      "exception": "ValueError",
+      "passed": true
+    },
+    {
+      "name": "reject out-of-range contraction ratio",
+      "exception": "ValueError",
+      "passed": true
+    },
+    {
+      "name": "reject nonpositive critical flow",
+      "exception": "ValueError",
+      "passed": true
+    }
+  ],
+  "passed": 101,
+  "total": 101,
+  "observations": {
+    "transition_discontinuity": {
+      "Re_2099": 0.03049070986183897,
+      "Re_2100": 0.0503134537544869,
+      "Re_2101": 0.0503050930663613,
+      "jump_percent": 65.01240536041874
+    },
+    "lfom_error_per_row_scope": {
+      "source_lfom_sha256": "d3fff51c113c6a030a385127219bfe30f37bc0a70c1bd9201dbb74a994c0d78a",
+      "fixture": "upstream default, mathematical only; no dimensions reported",
+      "row_errors": [
+        {
+          "row": 1,
+          "upstream_reported_relative_error": -1.0,
+          "numerical_prior_rows_relative_error": -1.0,
+          "numerical_inclusive_rows_relative_error": 0.018454167282395906
+        },
+        {
+          "row": 2,
+          "upstream_reported_relative_error": -0.10666744965708423,
+          "numerical_prior_rows_relative_error": -0.10666744965708364,
+          "numerical_inclusive_rows_relative_error": 0.02063932125321588
+        },
+        {
+          "row": 3,
+          "upstream_reported_relative_error": -0.0831298043674904,
+          "numerical_prior_rows_relative_error": -0.08312980436748985,
+          "numerical_inclusive_rows_relative_error": 0.0017413762393765353
+        },
+        {
+          "row": 4,
+          "upstream_reported_relative_error": -0.06336537580477662,
+          "numerical_prior_rows_relative_error": -0.06336537580477486,
+          "numerical_inclusive_rows_relative_error": 0.00028800965037478754
+        },
+        {
+          "row": 5,
+          "upstream_reported_relative_error": -0.04187940236510005,
+          "numerical_prior_rows_relative_error": -0.041879402365098684,
+          "numerical_inclusive_rows_relative_error": -0.007930930122352242
+        },
+        {
+          "row": 6,
+          "upstream_reported_relative_error": -0.04366253447575623,
+          "numerical_prior_rows_relative_error": -0.043662534475754966,
+          "numerical_inclusive_rows_relative_error": -0.00122694417232172
+        }
+      ],
+      "report_matches_prior_only": true,
+      "first_row_current_row_nonzero": true
+    }
+  },
+  "authority_granted": "none",
+  "empirical_validation": false,
+  "potability": "unverified"
+}
