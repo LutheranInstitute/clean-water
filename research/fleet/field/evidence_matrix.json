@@ -1,0 +1,48 @@
+{
+  "schema": "osw.clean-water.field-evidence/0.1",
+  "authority_granted": "none",
+  "potability": "unverified",
+  "upstream": {
+    "commit": "9bfaaa4e33550382e060ff0e467d9794faea76c8",
+    "url": "https://github.com/AguaClara-Reach/aguaclara/tree/9bfaaa4e33550382e060ff0e467d9794faea76c8",
+    "license": "MIT",
+    "source_files_observed_not_executed": [
+      {"path": "aguaclara/design/plant.py", "sha256": "4d229291cc4152883054314a64611eb767db0cee60b0ad06cf0f7727eacd1ce5", "objects": ["Plant.__init__", "Plant.design_floc"], "meaning": "Component assembly in this source comprises entrance/flocculation and sedimentation; not a complete disinfection or distribution simulation."},
+      {"path": "aguaclara/design/ent_floc.py", "sha256": "92b4e95705d0cbde31e4e49e681cf1674e1729ea5027c7bff312283980713712", "objects": ["EntTankFloc.__init__", "EntTankFloc._design_ent_floc"], "meaning": "Docstring references dose control but implemented component list contains entrance tank, flocculator and LFOM."},
+      {"path": "aguaclara/design/cdc.py", "sha256": "f986e5fa5d38f7e0361d70b5c789162417fd75496af6267a3bb8223465418171", "objects": ["CDC", "CDC.coag_nu", "CDC.coag_q_max"], "meaning": "Docstring describes coagulant/chlorine control; observed methods focus on coagulant properties and associated hydraulic quantities. Not a validated chlorine kinetics or microbiological inactivation model."},
+      {"path": "aguaclara/design/lfom.py", "sha256": "d3fff51c113c6a030a385127219bfe30f37bc0a70c1bd9201dbb74a994c0d78a", "objects": ["LFOM", "LFOM.q_per_row", "LFOM.error_per_row"], "meaning": "Flow-meter hydraulics; no evidence of disinfectant delivery or effective disinfection in a physical installation."},
+      {"path": "aguaclara/design/pipeline.py", "sha256": "b104c8c71b62f110274b1424b4b34fa60f5cbc2650033d2c77ded260fac2229d", "objects": ["PipelineComponent.headloss_pipeline", "PipelineComponent.flow_pipeline"], "meaning": "Hydraulic headloss/flow relationships are not network-wide microbiological or chemical integrity verification."},
+      {"path": "aguaclara/design/filter.py", "sha256": "37fc5914b90a24763214c97f63b66d3b2bbc1f3d9e79a2773c8abc3d58158801", "objects": ["Filter.n_tanks", "Filter.flow_rate_per_tank"], "meaning": "Capacity-related design quantities, not direct contaminant measurements."}
+    ]
+  },
+  "references": [
+    {"id": "brooks-2018", "kind": "primary_peer_reviewed_field_study", "url": "https://doi.org/10.4269/ajtmh.17-0577", "full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6159558/", "publication_year": 2018, "sample_campaign_year": 2016, "location": "rural Honduras", "claims": ["Five AguaClara plants and three nearby alternatives sampled in January dry conditions; four had filtration; AC-3 lacked filtration and chlorination was inoperable on sampling day.", "AC-4 and AC-5 followed across six events, three dry and three wet, May-July. At AC-5, E. coli detected at distant household tap on two wet-weather events despite non-detection at distribution tank.", "AC-5 wet-weather event geometric means for two detections: 2.1 and 3.2 MPN per 100 mL; across all three wet events, geometric mean was 1.0. The authors associated downstream contamination with intermittent supply and insufficient residual, but the study did not establish the exact intrusion mechanism.", "Endpoint-specific E. coli, turbidity and residual observations are not a complete microbial and chemical safety characterization."], "limitations": ["Small observational study", "Non-detection is bounded by study-specific assay detection limit; not a physical zero.", "No evidence of present-day El Bordo performance or transferability."]},
+    {"id": "who-2024-small-supplies", "kind": "guidance", "url": "https://www.who.int/publications/i/item/9789240088740", "claim": "Risk-based water safety planning, operational monitoring and independent surveillance are complementary."},
+    {"id": "who-2024-sanitary-inspection", "kind": "guidance", "url": "https://www.who.int/publications/i/item/9789240089006/", "claim": "Site-specific sanitary inspections identify priority contamination hazards and inform corrective actions."},
+    {"id": "who-2026-updated-guidelines", "kind": "guidance", "url": "https://www.who.int/publications/i/item/9789240121225", "claim": "Contemporaneous comprehensive reference; actual applicable local criteria and monitoring plans must be assessed by competent local professionals."}
+  ],
+  "site_records": {
+    "location_label": "El Bordo, Zacapa, Guatemala",
+    "classification": "principal_reported_not_independently_verified",
+    "reported_assets": ["cistern existing", "hydropneumatic pump existing", "water tank installation in progress", "filtration not installed"],
+    "source_water_type": null,
+    "system_layout": null,
+    "actual_pressure_or_flow": null,
+    "hazard_assessment_ref": null,
+    "applicable_local_requirements": null,
+    "local_monitoring_plan": null,
+    "sampling_locations": null,
+    "sample_results": [],
+    "qualified_local_review": null,
+    "physical_implementation_approved": false,
+    "authority_granted": "none",
+    "potability": "unverified"
+  },
+  "evidence_layers": [
+    {"stage": "intake/source", "model_evidence": "flow and hydraulics only", "field_evidence_needed": "source identity, source condition, local hazard assessment, representative samples, applicable standards"},
+    {"stage": "dose control/disinfection", "model_evidence": "upstream component calculations; no validated inactivation or actual dosing record", "field_evidence_needed": "qualified site-specific design validation, operational performance and independently verified water quality"},
+    {"stage": "filtration and storage/outlet", "model_evidence": "hydraulics/particle models cannot verify pathogen or chemical safety", "field_evidence_needed": "monitored operation, sanitation, reviewed sample reports covering relevant hazard classes"},
+    {"stage": "delivery/distribution", "model_evidence": "pipe-flow models do not establish actual contamination, pressure continuity or residual history", "field_evidence_needed": "site-specific network hazards, operation and sampling coverage, endpoint data and reviewer assessment"},
+    {"stage": "continuity", "model_evidence": "not tested", "field_evidence_needed": "approved monitoring, surveillance, maintenance, adverse-event response and reassessment after changes"}
+  ]
+}

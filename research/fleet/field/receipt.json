@@ -1,0 +1,40 @@
+{
+  "schema": "osw.clean-water.field-lane-receipt/0.1",
+  "scope": "local synthetic evidence-routing assertions and cited field research; not a real water test",
+  "upstream_revision": "9bfaaa4e33550382e060ff0e467d9794faea76c8",
+  "passed": 29,
+  "total": 29,
+  "python": "3.12.16",
+  "baseline_inspection": {
+    "schema": "osw.clean-water.field-inspection-receipt/0.1",
+    "status": "HOLD",
+    "issues": [
+      "delivery_microbiological_chemical_scope_missing",
+      "hazard_assessment_or_local_requirements_not_documented",
+      "incident_status_unknown",
+      "monitoring_plan_incomplete",
+      "monitoring_plan_missing_or_outside_review_window",
+      "qualified_local_review_date_invalid",
+      "qualified_local_review_not_documented",
+      "required_observations_not_eligible",
+      "site_layout_or_source_not_documented",
+      "source_outlet_delivery_scope_missing"
+    ],
+    "scope_records": 0,
+    "eligible_structure_records": 0,
+    "external_evidence_authenticated": false,
+    "potability": "unverified",
+    "authority_granted": "none",
+    "operation_authorized": false
+  },
+  "files_sha256": {
+    "field_gate.py": "d427833772d819e207d36bc216ad35b62e85d6ce76f63da7fbbb11ad1ecca739",
+    "test_field_gate.py": "8af3536c0c1262f8c7847861a40293fd0843259f29f10b620bb856f025339727",
+    "site_bundle.json": "2381b14eaafeaa571749e41e0f13e40a3d846ac0e9de923b573dc30722c7eb30",
+    "evidence_matrix.json": "d8a35959a14086a4885ceaa7ab4dda198aa65e94941557d391db9a863c13746f"
+  },
+  "physical_samples_tested": 0,
+  "upstream_dosing_functions_executed": false,
+  "authority_granted": "none",
+  "potability": "unverified"
+}

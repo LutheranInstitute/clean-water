@@ -1,0 +1,16 @@
+{
+  "schema": "osw.clean-water.field-review/0.1",
+  "classification": "real_site_unverified",
+  "requested_action": "inspect_evidence",
+  "requested_claim": null,
+  "authority_granted": "none",
+  "site_id": "el-bordo-proposed",
+  "as_of": "2027-01-01",
+  "site_verified": null,
+  "hazard_scope": null,
+  "monitoring_plan": null,
+  "reviewer": null,
+  "unresolved_incidents": null,
+  "observations": [],
+  "potability": "unverified"
+}
