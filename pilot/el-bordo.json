@@ -1,0 +1,47 @@
+{
+  "schema": "osw.clean-water.baseline/0.1",
+  "site": {
+    "label": "NLL sede · El Bordo",
+    "municipality": "Zacapa",
+    "country": "GT"
+  },
+  "recorded_on": "2027-01-01",
+  "provenance": "principal_reported",
+  "inspection_verified": false,
+  "components": [
+    {
+      "id": "cistern",
+      "status": "existing",
+      "capacity_liters": null
+    },
+    {
+      "id": "water_tank",
+      "status": "installation_in_progress",
+      "capacity_liters": null
+    },
+    {
+      "id": "hydropneumatic_pump",
+      "status": "existing",
+      "model": null,
+      "rated_flow": null,
+      "rated_pressure": null
+    },
+    {
+      "id": "filtration",
+      "status": "not_installed"
+    }
+  ],
+  "water_source": null,
+  "users_served": null,
+  "daily_demand_liters": null,
+  "plumbing_layout": null,
+  "sampling_results": [],
+  "potability": "unverified",
+  "treatment_design": "hold_pending_water_testing_and_technical_review",
+  "authority_granted": "none",
+  "approval": {
+    "purchase": false,
+    "installation": false,
+    "publication": false
+  }
+}
