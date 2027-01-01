@@ -1,0 +1,461 @@
+{
+  "schema": "osw.clean-water.audit-gravity/0.1",
+  "scope": "fixed synthetic laminar reduced-equation computational verification only",
+  "passed": 86,
+  "total": 86,
+  "checks": [
+    {
+      "name": "actual downloaded archive matches pinned requirements",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "single upstream physchem.py in archive",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "actual archive contains expected upstream physchem bytes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "working upstream physchem content matches archive",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "benchmark source matches prior receipt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "original benchmark rerun exits successfully",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "original benchmark rechecks 23/23",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fresh imported upstream hash matches pinned file",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source hashes and scope match prior receipt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no overclaim from receipt",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "all original cases and check labels preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A Hagen from integrated analytic solution",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A Reynolds independently recomputed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A:8 independent flux-balance flow",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A:8 independently predicted relative truncation error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A:8 independently predicted profile error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A:8 fresh saved flow/check agreement",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A:16 independent flux-balance flow",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A:16 independently predicted relative truncation error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A:16 independently predicted profile error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A:16 fresh saved flow/check agreement",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A:32 independent flux-balance flow",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A:32 independently predicted relative truncation error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A:32 independently predicted profile error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A:32 fresh saved flow/check agreement",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A:64 independent flux-balance flow",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A:64 independently predicted relative truncation error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A:64 independently predicted profile error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A:64 fresh saved flow/check agreement",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A:128 independent flux-balance flow",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A:128 independently predicted relative truncation error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A:128 independently predicted profile error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "A:128 fresh saved flow/check agreement",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B Hagen from integrated analytic solution",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B Reynolds independently recomputed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B:8 independent flux-balance flow",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B:8 independently predicted relative truncation error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B:8 independently predicted profile error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B:8 fresh saved flow/check agreement",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B:16 independent flux-balance flow",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B:16 independently predicted relative truncation error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B:16 independently predicted profile error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B:16 fresh saved flow/check agreement",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B:32 independent flux-balance flow",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B:32 independently predicted relative truncation error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B:32 independently predicted profile error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B:32 fresh saved flow/check agreement",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B:64 independent flux-balance flow",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B:64 independently predicted relative truncation error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B:64 independently predicted profile error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B:64 fresh saved flow/check agreement",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B:128 independent flux-balance flow",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B:128 independently predicted relative truncation error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B:128 independently predicted profile error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "B:128 fresh saved flow/check agreement",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "C Hagen from integrated analytic solution",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "C Reynolds independently recomputed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "C:8 independent flux-balance flow",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "C:8 independently predicted relative truncation error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "C:8 independently predicted profile error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "C:8 fresh saved flow/check agreement",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "C:16 independent flux-balance flow",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "C:16 independently predicted relative truncation error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "C:16 independently predicted profile error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "C:16 fresh saved flow/check agreement",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "C:32 independent flux-balance flow",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "C:32 independently predicted relative truncation error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "C:32 independently predicted profile error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "C:32 fresh saved flow/check agreement",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "C:64 independent flux-balance flow",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "C:64 independently predicted relative truncation error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "C:64 independently predicted profile error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "C:64 fresh saved flow/check agreement",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "C:128 independent flux-balance flow",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "C:128 independently predicted relative truncation error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "C:128 independently predicted profile error",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "C:128 fresh saved flow/check agreement",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "current process imported actual pinned source",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Pint alternate units cm and cSt invariant",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "upstream zero head correctly yields zero flow",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fixture rejects diameter_m=0.0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fixture rejects head_m=-0.1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fixture rejects head_m=0.0",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fixture rejects length_m=nan",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fixture rejects nu_m2_s=inf",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "fixture rejects diameter_m=0.1",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "fresh_original_count": 23,
+  "edge_probes": [
+    {
+      "diameter_m": 1e-100,
+      "accepted": false,
+      "exception": "ZeroDivisionError"
+    },
+    {
+      "diameter_m": 1e+100,
+      "accepted": false,
+      "exception": "OverflowError"
+    }
+  ],
+  "authority_granted": "none",
+  "empirical_validation": false,
+  "potability": "unverified",
+  "findings": [
+    "The second-order flow error is exactly 1/N\u00b2 for these annular discretizations; all three cases are dimensionally similar, not independent physical experiments.",
+    "Input rejection is scoped to predeclared academic fixtures; absurd finite magnitudes may fail by runtime exceptions, not a complete arbitrary-input validation interface.",
+    "The continuum equation imposes fully developed steady axisymmetric laminar flow, no entrance, bends, finite intake, settling, turbulent, or disinfection model.",
+    "Archive and actual imported physchem hash are verified. Other imported dependencies and compiler/platform are not covered by a complete transitive lock.",
+    "No instrument, field measurements, pathogen or potable-water certification."
+  ]
+}

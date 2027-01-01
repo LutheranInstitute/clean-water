@@ -47,3 +47,7 @@ See the [machine-readable source registry](sources.json); upstream revisions are
 ## Benchmark 01 · Gravity-driven flow
 
 [Run the actual pinned AguaClara flow function against our finite-volume reduced Navier–Stokes solver](benchmark/README.md). Three synthetic laminar cases, five meshes, 23/23 local checks; no measured El Bordo inputs, particle settling, full 3-D CFD or potability evidence.
+
+## Six-agent study · Gate A0
+
+[Full fleet study with reproducible tests and independent audit](fleet/README.md): 360/360 lane checks, independent reruns, 131/131 audit assertions, selected upstream suite 449 tests and 263 subtests. Assembled plant, physical performance and water quality remain HOLD.

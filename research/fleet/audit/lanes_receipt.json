@@ -1,0 +1,84 @@
+{
+  "schema": "osw.clean-water.audit-lanes/0.1",
+  "scope": "Same prepared interpreter reruns of five study lanes; exact receipt comparison, including local synthetic inputs and some expected rejection checks. Not independent implementations or 360 new validations.",
+  "lanes": [
+    {
+      "lane": "hydraulics",
+      "rerun_assertions": 101,
+      "rerun_assertion_total": 101,
+      "input_script_sha256": "dfdd163bb8a81a967858d55d1e0f866b4d83214d24ab4e8ae312ee6521b709d7",
+      "original_receipt_sha256": "15f9344d528a6c9e67467b0fe1e4229fd8c62c0eb1757fdeddd7076b7ab5ef0c",
+      "checks": {
+        "process_exit_zero": true,
+        "declared_pass_count_reproduced": true,
+        "receipt_exact_semantic_match": true,
+        "script_hash_matches_receipt": true,
+        "scope_stays_no_empirical_no_authority_no_potability": true
+      }
+    },
+    {
+      "lane": "flocculation",
+      "rerun_assertions": 54,
+      "rerun_assertion_total": 54,
+      "input_script_sha256": "fb16b63668f4d551e44fac655ff8c2548b313334d341b5af11e2673c7f5b0c3c",
+      "original_receipt_sha256": "7ac7699a2157ebcc77588ba1c9936f3d9fea8c5dc785084bda67587e751f362b",
+      "checks": {
+        "process_exit_zero": true,
+        "declared_pass_count_reproduced": true,
+        "receipt_exact_semantic_match": true,
+        "script_hash_matches_receipt": true,
+        "scope_stays_no_empirical_no_authority_no_potability": true
+      }
+    },
+    {
+      "lane": "sedimentation",
+      "rerun_assertions": 125,
+      "rerun_assertion_total": 125,
+      "input_script_sha256": "49eb8d8f60af69c22917cc02e0b5368a04a954f589f4e6ed9c5c3ab9f9acc067",
+      "original_receipt_sha256": "01f59f51c844887a463ac11f9f5bf1baee85538459075d8a47c0a113bc9512c9",
+      "checks": {
+        "process_exit_zero": true,
+        "declared_pass_count_reproduced": true,
+        "receipt_exact_semantic_match": true,
+        "script_hash_matches_receipt": true,
+        "scope_stays_no_empirical_no_authority_no_potability": true
+      }
+    },
+    {
+      "lane": "filtration",
+      "rerun_assertions": 51,
+      "rerun_assertion_total": 51,
+      "input_script_sha256": "1b0109d91e3da2bd9f87acca6316a65531814733bec01b88c602efce637751ba",
+      "original_receipt_sha256": "12148fa794afb5f63c9024cf7e25bdc54d9fdaf4b39a72de25a34ee375c88350",
+      "checks": {
+        "process_exit_zero": true,
+        "declared_pass_count_reproduced": true,
+        "receipt_exact_semantic_match": true,
+        "script_hash_matches_receipt": true,
+        "scope_stays_no_empirical_no_authority_no_potability": true
+      }
+    },
+    {
+      "lane": "field",
+      "rerun_assertions": 29,
+      "rerun_assertion_total": 29,
+      "input_script_sha256": "8af3536c0c1262f8c7847861a40293fd0843259f29f10b620bb856f025339727",
+      "original_receipt_sha256": "5319faf897362368e7dc7290535f45e91c71c208bc79db1a4d675507767cfa9b",
+      "checks": {
+        "process_exit_zero": true,
+        "declared_pass_count_reproduced": true,
+        "receipt_exact_semantic_match": true,
+        "script_hash_matches_receipt": true,
+        "scope_stays_no_empirical_no_authority_no_potability": true,
+        "immutable_field_scope": true,
+        "field_output_hashes_match_current_files": true
+      }
+    }
+  ],
+  "passed": 27,
+  "total": 27,
+  "rerun_assertions": 360,
+  "authority_granted": "none",
+  "empirical_validation": false,
+  "potability": "unverified"
+}
