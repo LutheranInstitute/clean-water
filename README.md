@@ -32,6 +32,8 @@ Do not assume that a filter, clear water, an installed pump, or a completed chec
 - [Field checklist and acceptance gates](docs/field-checklist.md)
 - [Blank sampling log](templates/water-samples.csv)
 - [Agent handoff](AGENTS.md)
+- [🌪️ Research lane: from curiosity to evidence](research/README.md)
+- [Scientific source registry, including pinned code revisions](research/sources.json)
 
 The goal is a reusable, forkable learning resource. Site-specific measurements and authorization must be established independently by each community. Do not publish identifying household or child data, credentials, precise private locations or unredacted lab reports. Publication and license choice await the principal's review.
 
