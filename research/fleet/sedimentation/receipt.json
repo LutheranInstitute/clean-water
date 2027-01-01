@@ -1,0 +1,781 @@
+{
+  "schema": "osw.clean-water.sedimentation-verification/0.1",
+  "scope": "synthetic no-coagulant limiting-case floc creeping-drag; not empirical or treatment design",
+  "upstream_revision": "9bfaaa4e33550382e060ff0e467d9794faea76c8",
+  "upstream_hash_matches": true,
+  "upstream_sha256": {
+    "floc_model": "1fc295d8ed95ac7f671924520e7ac79b20d1fba59858b6536b24b8c43f27486b",
+    "physchem": "68f63f3f87f5cf3b48348af32f62decfaee12247742c3ed52c1e41151802cedf"
+  },
+  "upstream_api": [
+    "dens_floc_init",
+    "dens_floc",
+    "vel_term_floc",
+    "diam_floc_vel_term"
+  ],
+  "script_sha256": "49eb8d8f60af69c22917cc02e0b5368a04a954f589f4e6ed9c5c3ab9f9acc067",
+  "versions": {
+    "python": "3.12.16",
+    "aguaclara": "0.4.0",
+    "numpy": "2.3.5",
+    "pint": "0.26.2",
+    "scipy": "1.17.0"
+  },
+  "shared_inputs": {
+    "temperature_K": 293.15,
+    "water_density_kg_m3": 998.2,
+    "water_kinematic_viscosity_m2_s": 1.0035551586946028e-06,
+    "gravity_m_s2": 9.80665,
+    "dimensionless_drag_shape_factor": 1.875,
+    "fictional_primary_diameter_m": 2e-06,
+    "fictional_primary_density_kg_m3": 1200.0,
+    "zero_algebraic_coagulant_fraction": true
+  },
+  "tolerances": {
+    "relative_error": 2e-10,
+    "normalized_force_residual": 2e-12,
+    "transient_end_error": 2e-07,
+    "max_particle_reynolds": 0.05
+  },
+  "cases": [
+    {
+      "fractal_exponent": 1.8,
+      "synthetic_size_ratio": 1.0,
+      "particle_reynolds": 4.6661423781975747e-07,
+      "density_relative_error": 0.0,
+      "velocity_relative_error": 1.130527385030577e-16,
+      "inverse_diameter_relative_error": 2.1175823681357508e-16,
+      "force_balance_relative_residual": 0.0,
+      "transient": [
+        {
+          "steps_per_tau": 8,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.038395405791900976,
+          "end_relative_error_to_root": 3.775989559607645e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 16,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.018675726575840372,
+          "end_relative_error_to_root": 6.678005264346177e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 32,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.009213672666997312,
+          "end_relative_error_to_root": 8.717628191526754e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 64,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.004576527194268273,
+          "end_relative_error_to_root": 9.918118229864127e-08,
+          "positive_monotonic_samples": true
+        }
+      ],
+      "transient_observed_order_fine": 1.0095230910767885,
+      "checks": {
+        "initial_density_matches_primary": true,
+        "effective_density": true,
+        "upstream_velocity_matches_force_balance_root": true,
+        "upstream_inverse_returns_original_size": true,
+        "force_balance_relative_residual": true,
+        "creeping_scope": true,
+        "transient_monotonic": true,
+        "transient_mesh_refinement": true,
+        "transient_relaxes_to_terminal_root": true
+      }
+    },
+    {
+      "fractal_exponent": 1.8,
+      "synthetic_size_ratio": 2.0,
+      "particle_reynolds": 1.624845150303926e-06,
+      "density_relative_error": 0.0,
+      "velocity_relative_error": 3.895904842391171e-16,
+      "inverse_diameter_relative_error": 2.1175823681357508e-16,
+      "force_balance_relative_residual": 2.1862810054511774e-16,
+      "transient": [
+        {
+          "steps_per_tau": 8,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.038395405791901004,
+          "end_relative_error_to_root": 3.775989553646194e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 16,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.01867572657584072,
+          "end_relative_error_to_root": 6.67800525480025e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 32,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.009213672666997252,
+          "end_relative_error_to_root": 8.717628200060154e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 64,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.0045765271942681835,
+          "end_relative_error_to_root": 9.918118188024532e-08,
+          "positive_monotonic_samples": true
+        }
+      ],
+      "transient_observed_order_fine": 1.0095230910768072,
+      "checks": {
+        "initial_density_matches_primary": true,
+        "effective_density": true,
+        "upstream_velocity_matches_force_balance_root": true,
+        "upstream_inverse_returns_original_size": true,
+        "force_balance_relative_residual": true,
+        "creeping_scope": true,
+        "transient_monotonic": true,
+        "transient_mesh_refinement": true,
+        "transient_relaxes_to_terminal_root": true
+      }
+    },
+    {
+      "fractal_exponent": 1.8,
+      "synthetic_size_ratio": 4.0,
+      "particle_reynolds": 5.658039443464233e-06,
+      "density_relative_error": 0.0,
+      "velocity_relative_error": 1.4917398278932402e-16,
+      "inverse_diameter_relative_error": 2.1175823681357508e-16,
+      "force_balance_relative_residual": 0.0,
+      "transient": [
+        {
+          "steps_per_tau": 8,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.03839540579190089,
+          "end_relative_error_to_root": 3.7759895762394945e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 16,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.018675726575840285,
+          "end_relative_error_to_root": 6.67800527527253e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 32,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.009213672666996896,
+          "end_relative_error_to_root": 8.717628219252956e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 64,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.004576527194268091,
+          "end_relative_error_to_root": 9.918118242108011e-08,
+          "positive_monotonic_samples": true
+        }
+      ],
+      "transient_observed_order_fine": 1.0095230910767805,
+      "checks": {
+        "initial_density_matches_primary": true,
+        "effective_density": true,
+        "upstream_velocity_matches_force_balance_root": true,
+        "upstream_inverse_returns_original_size": true,
+        "force_balance_relative_residual": true,
+        "creeping_scope": true,
+        "transient_monotonic": true,
+        "transient_mesh_refinement": true,
+        "transient_relaxes_to_terminal_root": true
+      }
+    },
+    {
+      "fractal_exponent": 1.8,
+      "synthetic_size_ratio": 8.0,
+      "particle_reynolds": 1.9702437698637912e-05,
+      "density_relative_error": 0.0,
+      "velocity_relative_error": 0.0,
+      "inverse_diameter_relative_error": 0.0,
+      "force_balance_relative_residual": 0.0,
+      "transient": [
+        {
+          "steps_per_tau": 8,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.038395405791901115,
+          "end_relative_error_to_root": 3.775989583809054e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 16,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.018675726575840317,
+          "end_relative_error_to_root": 6.67800529275652e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 32,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.009213672666997595,
+          "end_relative_error_to_root": 8.717628215927726e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 64,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.004576527194268263,
+          "end_relative_error_to_root": 9.918118187225665e-08,
+          "positive_monotonic_samples": true
+        }
+      ],
+      "transient_observed_order_fine": 1.0095230910768356,
+      "checks": {
+        "initial_density_matches_primary": true,
+        "effective_density": true,
+        "upstream_velocity_matches_force_balance_root": true,
+        "upstream_inverse_returns_original_size": true,
+        "force_balance_relative_residual": true,
+        "creeping_scope": true,
+        "transient_monotonic": true,
+        "transient_mesh_refinement": true,
+        "transient_relaxes_to_terminal_root": true
+      }
+    },
+    {
+      "fractal_exponent": 2.3,
+      "synthetic_size_ratio": 1.0,
+      "particle_reynolds": 4.6661423781975747e-07,
+      "density_relative_error": 0.0,
+      "velocity_relative_error": 1.130527385030577e-16,
+      "inverse_diameter_relative_error": 2.1175823681357508e-16,
+      "force_balance_relative_residual": 0.0,
+      "transient": [
+        {
+          "steps_per_tau": 8,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.038395405791900976,
+          "end_relative_error_to_root": 3.775989559607645e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 16,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.018675726575840372,
+          "end_relative_error_to_root": 6.678005264346177e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 32,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.009213672666997312,
+          "end_relative_error_to_root": 8.717628191526754e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 64,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.004576527194268273,
+          "end_relative_error_to_root": 9.918118229864127e-08,
+          "positive_monotonic_samples": true
+        }
+      ],
+      "transient_observed_order_fine": 1.0095230910767885,
+      "checks": {
+        "initial_density_matches_primary": true,
+        "effective_density": true,
+        "upstream_velocity_matches_force_balance_root": true,
+        "upstream_inverse_returns_original_size": true,
+        "force_balance_relative_residual": true,
+        "creeping_scope": true,
+        "transient_monotonic": true,
+        "transient_mesh_refinement": true,
+        "transient_relaxes_to_terminal_root": true
+      }
+    },
+    {
+      "fractal_exponent": 2.3,
+      "synthetic_size_ratio": 2.0,
+      "particle_reynolds": 2.297878048315961e-06,
+      "density_relative_error": 0.0,
+      "velocity_relative_error": 3.6730943105497406e-16,
+      "inverse_diameter_relative_error": 0.0,
+      "force_balance_relative_residual": 1.545934124533871e-16,
+      "transient": [
+        {
+          "steps_per_tau": 8,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.03839540579190123,
+          "end_relative_error_to_root": 3.775989564648334e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 16,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.018675726575840466,
+          "end_relative_error_to_root": 6.678005254535577e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 32,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.009213672666997422,
+          "end_relative_error_to_root": 8.717628170733649e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 64,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.004576527194268579,
+          "end_relative_error_to_root": 9.918118274791463e-08,
+          "positive_monotonic_samples": true
+        }
+      ],
+      "transient_observed_order_fine": 1.0095230910767088,
+      "checks": {
+        "initial_density_matches_primary": true,
+        "effective_density": true,
+        "upstream_velocity_matches_force_balance_root": true,
+        "upstream_inverse_returns_original_size": true,
+        "force_balance_relative_residual": true,
+        "creeping_scope": true,
+        "transient_monotonic": true,
+        "transient_mesh_refinement": true,
+        "transient_relaxes_to_terminal_root": true
+      }
+    },
+    {
+      "fractal_exponent": 2.3,
+      "synthetic_size_ratio": 4.0,
+      "particle_reynolds": 1.1316078886928463e-05,
+      "density_relative_error": 0.0,
+      "velocity_relative_error": 2.9834796557864814e-16,
+      "inverse_diameter_relative_error": 2.1175823681357508e-16,
+      "force_balance_relative_residual": 1.255688697261516e-16,
+      "transient": [
+        {
+          "steps_per_tau": 8,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.03839540579190126,
+          "end_relative_error_to_root": 3.7759895613220975e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 16,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.018675726575840646,
+          "end_relative_error_to_root": 6.678005260355134e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 32,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.009213672666997135,
+          "end_relative_error_to_root": 8.717628204335561e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 64,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.004576527194268328,
+          "end_relative_error_to_root": 9.918118227190616e-08,
+          "positive_monotonic_samples": true
+        }
+      ],
+      "transient_observed_order_fine": 1.0095230910767432,
+      "checks": {
+        "initial_density_matches_primary": true,
+        "effective_density": true,
+        "upstream_velocity_matches_force_balance_root": true,
+        "upstream_inverse_returns_original_size": true,
+        "force_balance_relative_residual": true,
+        "creeping_scope": true,
+        "transient_monotonic": true,
+        "transient_mesh_refinement": true,
+        "transient_relaxes_to_terminal_root": true
+      }
+    },
+    {
+      "fractal_exponent": 2.3,
+      "synthetic_size_ratio": 8.0,
+      "particle_reynolds": 5.5726909210449335e-05,
+      "density_relative_error": 0.0,
+      "velocity_relative_error": 3.63500774983897e-16,
+      "inverse_diameter_relative_error": 2.1175823681357508e-16,
+      "force_balance_relative_residual": 2.039872306856212e-16,
+      "transient": [
+        {
+          "steps_per_tau": 8,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.03839540579190124,
+          "end_relative_error_to_root": 3.775989550395597e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 16,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.0186757265758405,
+          "end_relative_error_to_root": 6.678005257495038e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 32,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.009213672666997753,
+          "end_relative_error_to_root": 8.717628183289156e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 64,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.004576527194268611,
+          "end_relative_error_to_root": 9.918118221351392e-08,
+          "positive_monotonic_samples": true
+        }
+      ],
+      "transient_observed_order_fine": 1.009523091076751,
+      "checks": {
+        "initial_density_matches_primary": true,
+        "effective_density": true,
+        "upstream_velocity_matches_force_balance_root": true,
+        "upstream_inverse_returns_original_size": true,
+        "force_balance_relative_residual": true,
+        "creeping_scope": true,
+        "transient_monotonic": true,
+        "transient_mesh_refinement": true,
+        "transient_relaxes_to_terminal_root": true
+      }
+    },
+    {
+      "fractal_exponent": 2.8,
+      "synthetic_size_ratio": 1.0,
+      "particle_reynolds": 4.6661423781975747e-07,
+      "density_relative_error": 0.0,
+      "velocity_relative_error": 1.130527385030577e-16,
+      "inverse_diameter_relative_error": 2.1175823681357508e-16,
+      "force_balance_relative_residual": 0.0,
+      "transient": [
+        {
+          "steps_per_tau": 8,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.038395405791900976,
+          "end_relative_error_to_root": 3.775989559607645e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 16,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.018675726575840372,
+          "end_relative_error_to_root": 6.678005264346177e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 32,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.009213672666997312,
+          "end_relative_error_to_root": 8.717628191526754e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 64,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.004576527194268273,
+          "end_relative_error_to_root": 9.918118229864127e-08,
+          "positive_monotonic_samples": true
+        }
+      ],
+      "transient_observed_order_fine": 1.0095230910767885,
+      "checks": {
+        "initial_density_matches_primary": true,
+        "effective_density": true,
+        "upstream_velocity_matches_force_balance_root": true,
+        "upstream_inverse_returns_original_size": true,
+        "force_balance_relative_residual": true,
+        "creeping_scope": true,
+        "transient_monotonic": true,
+        "transient_mesh_refinement": true,
+        "transient_relaxes_to_terminal_root": true
+      }
+    },
+    {
+      "fractal_exponent": 2.8,
+      "synthetic_size_ratio": 2.0,
+      "particle_reynolds": 3.249690300607851e-06,
+      "density_relative_error": 0.0,
+      "velocity_relative_error": 5.194539789854896e-16,
+      "inverse_diameter_relative_error": 0.0,
+      "force_balance_relative_residual": 2.1862810054511779e-16,
+      "transient": [
+        {
+          "steps_per_tau": 8,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.038395405791901226,
+          "end_relative_error_to_root": 3.775989553646195e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 16,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.018675726575840726,
+          "end_relative_error_to_root": 6.678005241813902e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 32,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.009213672666997462,
+          "end_relative_error_to_root": 8.717628200060157e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 64,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.004576527194268596,
+          "end_relative_error_to_root": 9.918118188024535e-08,
+          "positive_monotonic_samples": true
+        }
+      ],
+      "transient_observed_order_fine": 1.00952309107671,
+      "checks": {
+        "initial_density_matches_primary": true,
+        "effective_density": true,
+        "upstream_velocity_matches_force_balance_root": true,
+        "upstream_inverse_returns_original_size": true,
+        "force_balance_relative_residual": true,
+        "creeping_scope": true,
+        "transient_monotonic": true,
+        "transient_mesh_refinement": true,
+        "transient_relaxes_to_terminal_root": true
+      }
+    },
+    {
+      "fractal_exponent": 2.8,
+      "synthetic_size_ratio": 4.0,
+      "particle_reynolds": 2.2632157773856926e-05,
+      "density_relative_error": 0.0,
+      "velocity_relative_error": 2.9834796557864814e-16,
+      "inverse_diameter_relative_error": 2.1175823681357508e-16,
+      "force_balance_relative_residual": 1.255688697261516e-16,
+      "transient": [
+        {
+          "steps_per_tau": 8,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.03839540579190114,
+          "end_relative_error_to_root": 3.7759895613220975e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 16,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.018675726575840646,
+          "end_relative_error_to_root": 6.678005260355134e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 32,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.009213672666997135,
+          "end_relative_error_to_root": 8.717628204335561e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 64,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.004576527194268328,
+          "end_relative_error_to_root": 9.918118227190616e-08,
+          "positive_monotonic_samples": true
+        }
+      ],
+      "transient_observed_order_fine": 1.0095230910767432,
+      "checks": {
+        "initial_density_matches_primary": true,
+        "effective_density": true,
+        "upstream_velocity_matches_force_balance_root": true,
+        "upstream_inverse_returns_original_size": true,
+        "force_balance_relative_residual": true,
+        "creeping_scope": true,
+        "transient_monotonic": true,
+        "transient_mesh_refinement": true,
+        "transient_relaxes_to_terminal_root": true
+      }
+    },
+    {
+      "fractal_exponent": 2.8,
+      "synthetic_size_ratio": 8.0,
+      "particle_reynolds": 0.0001576195015891032,
+      "density_relative_error": 0.0,
+      "velocity_relative_error": 3.427118172769052e-16,
+      "inverse_diameter_relative_error": 2.1175823681357508e-16,
+      "force_balance_relative_residual": 1.4424075409326734e-16,
+      "transient": [
+        {
+          "steps_per_tau": 8,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.03839540579190114,
+          "end_relative_error_to_root": 3.775989566673466e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 16,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.0186757265758406,
+          "end_relative_error_to_root": 6.678005275620933e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 32,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.009213672666997602,
+          "end_relative_error_to_root": 8.717628215927731e-08,
+          "positive_monotonic_samples": true
+        },
+        {
+          "steps_per_tau": 64,
+          "nondimensional_time_final": 16,
+          "one_tau_relative_error": 0.004576527194268267,
+          "end_relative_error_to_root": 9.918118187225672e-08,
+          "positive_monotonic_samples": true
+        }
+      ],
+      "transient_observed_order_fine": 1.0095230910768356,
+      "checks": {
+        "initial_density_matches_primary": true,
+        "effective_density": true,
+        "upstream_velocity_matches_force_balance_root": true,
+        "upstream_inverse_returns_original_size": true,
+        "force_balance_relative_residual": true,
+        "creeping_scope": true,
+        "transient_monotonic": true,
+        "transient_mesh_refinement": true,
+        "transient_relaxes_to_terminal_root": true
+      }
+    }
+  ],
+  "scaling_tests": [
+    {
+      "fractal_exponent": 1.8,
+      "size_ratio_pair": [
+        1.0,
+        2.0
+      ],
+      "relative_error": 1.27531136206675e-16,
+      "pass": true
+    },
+    {
+      "fractal_exponent": 1.8,
+      "size_ratio_pair": [
+        2.0,
+        4.0
+      ],
+      "relative_error": 1.27531136206675e-16,
+      "pass": true
+    },
+    {
+      "fractal_exponent": 1.8,
+      "size_ratio_pair": [
+        4.0,
+        8.0
+      ],
+      "relative_error": 0.0,
+      "pass": true
+    },
+    {
+      "fractal_exponent": 2.3,
+      "size_ratio_pair": [
+        1.0,
+        2.0
+      ],
+      "relative_error": 0.0,
+      "pass": true
+    },
+    {
+      "fractal_exponent": 2.3,
+      "size_ratio_pair": [
+        2.0,
+        4.0
+      ],
+      "relative_error": 1.803562624483303e-16,
+      "pass": true
+    },
+    {
+      "fractal_exponent": 2.3,
+      "size_ratio_pair": [
+        4.0,
+        8.0
+      ],
+      "relative_error": 0.0,
+      "pass": true
+    },
+    {
+      "fractal_exponent": 2.8,
+      "size_ratio_pair": [
+        1.0,
+        2.0
+      ],
+      "relative_error": 1.27531136206675e-16,
+      "pass": true
+    },
+    {
+      "fractal_exponent": 2.8,
+      "size_ratio_pair": [
+        2.0,
+        4.0
+      ],
+      "relative_error": 0.0,
+      "pass": true
+    },
+    {
+      "fractal_exponent": 2.8,
+      "size_ratio_pair": [
+        4.0,
+        8.0
+      ],
+      "relative_error": 0.0,
+      "pass": true
+    }
+  ],
+  "guard_rejection_tests": [
+    {
+      "label": "nonfinite input",
+      "pass": true
+    },
+    {
+      "label": "negative primary diameter",
+      "pass": true
+    },
+    {
+      "label": "sub-primary size",
+      "pass": true
+    },
+    {
+      "label": "inverse-singular exponent",
+      "pass": true
+    },
+    {
+      "label": "fractal exponent above Euclidean",
+      "pass": true
+    },
+    {
+      "label": "non-settling density",
+      "pass": true
+    },
+    {
+      "label": "nonpositive viscosity",
+      "pass": true
+    },
+    {
+      "label": "out-of-scope particle Reynolds",
+      "pass": true
+    }
+  ],
+  "passed": 125,
+  "total": 125,
+  "max_terminal_relative_error": 5.194539789854896e-16,
+  "max_particle_reynolds": 0.0001576195015891032,
+  "empirical_validation": false,
+  "full_3d_cfd": false,
+  "plate_capture_validated": false,
+  "design_or_operational_recommendation": false,
+  "potability": "unverified",
+  "authority_granted": "none"
+}

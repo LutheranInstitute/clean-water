@@ -1,0 +1,420 @@
+{
+  "schema": "osw.clean-water.filtration-study/0.1",
+  "scope": "Synthetic algebraic fixed-bed hydraulic consistency only; no media recommendation, full CFD, filter design or contaminant evidence",
+  "upstream_revision": "9bfaaa4e33550382e060ff0e467d9794faea76c8",
+  "upstream_url": "https://github.com/AguaClara-Reach/aguaclara/tree/9bfaaa4e33550382e060ff0e467d9794faea76c8",
+  "upstream_source_sha256": {
+    "physchem": "68f63f3f87f5cf3b48348af32f62decfaee12247742c3ed52c1e41151802cedf",
+    "filter": "37fc5914b90a24763214c97f63b66d3b2bbc1f3d9e79a2773c8abc3d58158801",
+    "plant": "4d229291cc4152883054314a64611eb767db0cee60b0ad06cf0f7727eacd1ce5"
+  },
+  "script_sha256": "1b0109d91e3da2bd9f87acca6316a65531814733bec01b88c602efce637751ba",
+  "versions": {
+    "python": "3.12.16",
+    "aguaclara": "0.4.0",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pint": "0.26.2"
+  },
+  "passed": 51,
+  "total": 51,
+  "checks": [
+    {
+      "name": "Re identity Re=0.01,porosity=0.37,T=288",
+      "passed": true,
+      "relative_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "dimensionless friction Re=0.01,porosity=0.37,T=288",
+      "passed": true,
+      "relative_error": 1.2125181419140142e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "Darcy\u2013Forchheimer balance Re=0.01,porosity=0.37,T=288",
+      "passed": true,
+      "relative_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "energy dissipation gradient Re=0.01,porosity=0.37,T=288",
+      "passed": true,
+      "relative_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "Re identity Re=0.01,porosity=0.62,T=306",
+      "passed": true,
+      "relative_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "dimensionless friction Re=0.01,porosity=0.62,T=306",
+      "passed": true,
+      "relative_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "Darcy\u2013Forchheimer balance Re=0.01,porosity=0.62,T=306",
+      "passed": true,
+      "relative_error": 1.4156724963127207e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "energy dissipation gradient Re=0.01,porosity=0.62,T=306",
+      "passed": true,
+      "relative_error": 1.1809388590063375e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "Re identity Re=1,porosity=0.37,T=288",
+      "passed": true,
+      "relative_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "dimensionless friction Re=1,porosity=0.37,T=288",
+      "passed": true,
+      "relative_error": 1.8729297812457331e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "Darcy\u2013Forchheimer balance Re=1,porosity=0.37,T=288",
+      "passed": true,
+      "relative_error": 2.3376607800240423e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "energy dissipation gradient Re=1,porosity=0.37,T=288",
+      "passed": true,
+      "relative_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "Re identity Re=1,porosity=0.62,T=306",
+      "passed": true,
+      "relative_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "dimensionless friction Re=1,porosity=0.62,T=306",
+      "passed": true,
+      "relative_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "Darcy\u2013Forchheimer balance Re=1,porosity=0.62,T=306",
+      "passed": true,
+      "relative_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "energy dissipation gradient Re=1,porosity=0.62,T=306",
+      "passed": true,
+      "relative_error": 1.502948139153554e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "Re identity Re=100,porosity=0.37,T=288",
+      "passed": true,
+      "relative_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "dimensionless friction Re=100,porosity=0.37,T=288",
+      "passed": true,
+      "relative_error": 1.3664283380001925e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "Darcy\u2013Forchheimer balance Re=100,porosity=0.37,T=288",
+      "passed": true,
+      "relative_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "energy dissipation gradient Re=100,porosity=0.37,T=288",
+      "passed": true,
+      "relative_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "Re identity Re=100,porosity=0.62,T=306",
+      "passed": true,
+      "relative_error": 1.4210854715202004e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "dimensionless friction Re=100,porosity=0.62,T=306",
+      "passed": true,
+      "relative_error": 1.3664283380001925e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "Darcy\u2013Forchheimer balance Re=100,porosity=0.62,T=306",
+      "passed": true,
+      "relative_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "energy dissipation gradient Re=100,porosity=0.62,T=306",
+      "passed": true,
+      "relative_error": 1.3145485609408246e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "Re identity Re=0.0001,porosity=0.47,T=298",
+      "passed": true,
+      "relative_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "dimensionless friction Re=0.0001,porosity=0.47,T=298",
+      "passed": true,
+      "relative_error": 1.5522024801229038e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "Darcy\u2013Forchheimer balance Re=0.0001,porosity=0.47,T=298",
+      "passed": true,
+      "relative_error": 2.0157215166533763e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "energy dissipation gradient Re=0.0001,porosity=0.47,T=298",
+      "passed": true,
+      "relative_error": 1.8365097588632892e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "viscous formal asymptote",
+      "passed": true,
+      "relative_error": 1.1666666663604227e-06
+    },
+    {
+      "name": "Re identity Re=100000,porosity=0.47,T=298",
+      "passed": true,
+      "relative_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "dimensionless friction Re=100000,porosity=0.47,T=298",
+      "passed": true,
+      "relative_error": 1.267739679846025e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "Darcy\u2013Forchheimer balance Re=100000,porosity=0.47,T=298",
+      "passed": true,
+      "relative_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "energy dissipation gradient Re=100000,porosity=0.47,T=298",
+      "passed": true,
+      "relative_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "inertial formal asymptote",
+      "passed": true,
+      "relative_error": 0.0008571428571427868
+    },
+    {
+      "name": "Re identity Re=2,porosity=0.47,T=298",
+      "passed": true,
+      "relative_error": 1.1102230246251565e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "dimensionless friction Re=2,porosity=0.47,T=298",
+      "passed": true,
+      "relative_error": 1.8515771615898377e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "Darcy\u2013Forchheimer balance Re=2,porosity=0.47,T=298",
+      "passed": true,
+      "relative_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "energy dissipation gradient Re=2,porosity=0.47,T=298",
+      "passed": true,
+      "relative_error": 1.4872188352795272e-16,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "uniform-bed series additivity",
+      "passed": true,
+      "relative_error": 0.0,
+      "tolerance": 1e-11
+    },
+    {
+      "name": "upstream zero velocity",
+      "passed": true,
+      "exception": "ValueError"
+    },
+    {
+      "name": "upstream negative velocity",
+      "passed": true,
+      "exception": "ValueError"
+    },
+    {
+      "name": "upstream zero particle scale",
+      "passed": true,
+      "exception": "ValueError"
+    },
+    {
+      "name": "upstream porosity unity",
+      "passed": true,
+      "exception": "ValueError"
+    },
+    {
+      "name": "upstream porosity > unity",
+      "passed": true,
+      "exception": "ValueError"
+    },
+    {
+      "name": "upstream porosity negative",
+      "passed": true,
+      "exception": "ValueError"
+    },
+    {
+      "name": "deprecated Kozeny path",
+      "passed": true,
+      "exception": "DeprecatedFunctionError"
+    },
+    {
+      "name": "local guard zero porosity",
+      "passed": true,
+      "exception": "ValueError"
+    },
+    {
+      "name": "local guard negative span",
+      "passed": true,
+      "exception": "ValueError"
+    },
+    {
+      "name": "local guard NaN velocity",
+      "passed": true,
+      "exception": "ValueError"
+    },
+    {
+      "name": "local guard infinite scale",
+      "passed": true,
+      "exception": "ValueError"
+    },
+    {
+      "name": "local guard temperature outside scope",
+      "passed": true,
+      "exception": "ValueError"
+    }
+  ],
+  "cases": [
+    {
+      "Re": 0.01,
+      "porosity": 0.37,
+      "temperature_K": 288.0,
+      "relative_head_error": 0.0,
+      "inertial_fraction": 0.00011665305714333329
+    },
+    {
+      "Re": 0.01,
+      "porosity": 0.62,
+      "temperature_K": 306.0,
+      "relative_head_error": 1.4156724963127207e-16,
+      "inertial_fraction": 0.00011665305714333329
+    },
+    {
+      "Re": 1.0,
+      "porosity": 0.37,
+      "temperature_K": 288.0,
+      "relative_head_error": 2.3376607800240423e-16,
+      "inertial_fraction": 0.011532125205930808
+    },
+    {
+      "Re": 1.0,
+      "porosity": 0.62,
+      "temperature_K": 306.0,
+      "relative_head_error": 0.0,
+      "inertial_fraction": 0.01153212520593081
+    },
+    {
+      "Re": 100.0,
+      "porosity": 0.37,
+      "temperature_K": 288.0,
+      "relative_head_error": 0.0,
+      "inertial_fraction": 0.5384615384615384
+    },
+    {
+      "Re": 100.0,
+      "porosity": 0.62,
+      "temperature_K": 306.0,
+      "relative_head_error": 0.0,
+      "inertial_fraction": 0.5384615384615385
+    },
+    {
+      "Re": 0.0001,
+      "porosity": 0.47,
+      "temperature_K": 298.0,
+      "relative_head_error": 2.0157215166533763e-16,
+      "inertial_fraction": 1.1666653055571434e-06
+    },
+    {
+      "Re": 100000.0,
+      "porosity": 0.47,
+      "temperature_K": 298.0,
+      "relative_head_error": 0.0,
+      "inertial_fraction": 0.9991435912075364
+    },
+    {
+      "Re": 2.0,
+      "porosity": 0.47,
+      "temperature_K": 298.0,
+      "relative_head_error": 0.0,
+      "inertial_fraction": 0.022801302931596087
+    }
+  ],
+  "observed_gaps": [
+    {
+      "name": "zero porosity re_ergun",
+      "result": "returned",
+      "type": "Quantity",
+      "value_sign": "nonnegative_or_na",
+      "implication": "Unphysical endpoint accepted by Reynolds helper."
+    },
+    {
+      "name": "zero porosity headloss_ergun",
+      "result": "raised",
+      "exception": "ZeroDivisionError",
+      "implication": "Downstream division by zero rather than explicit input guard."
+    },
+    {
+      "name": "negative length headloss_ergun",
+      "result": "returned",
+      "type": "Quantity",
+      "value_sign": "negative",
+      "implication": "Unphysical negative head returned."
+    },
+    {
+      "name": "Filter.n_tanks default",
+      "result": "raised",
+      "exception": "DimensionalityError",
+      "implication": "Dimensioned q incompatible with math.ceil(q/40); property inaccessible."
+    },
+    {
+      "name": "Filter.flow_rate_per_tank default",
+      "result": "raised",
+      "exception": "DimensionalityError",
+      "implication": "Fails via n_tanks; additionally calls @property as method in source."
+    }
+  ],
+  "empirical_validation": false,
+  "removal_validated": false,
+  "backwash_validated": false,
+  "full_3d_cfd": false,
+  "potability": "unverified",
+  "authority_granted": "none"
+}
