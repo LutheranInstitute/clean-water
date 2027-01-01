@@ -122,6 +122,6 @@ No sumar depósitos a ventas. Separar costos por línea y reservar mantenimiento
 - CPSC, Generator safety: https://www.cpsc.gov/Safety-Education/Safety-Guides/Carbon-Monoxide-Home/Generators-and-Engine-Driven-Tools
 - Referencias de mercado: [Jireh](https://www.businesses10.com/GT/Zacapa/505936192612443/Purificadora-JIREH-Zacapa), [Aqua Finner](https://www.foodbevg.com/GT/Guatemala-City/928188137047787/Aqua-Finner), [Salvavidas Zacapa](https://salvavidasenlinea.com.gt/location/zacapa/).
 - AguaClara: https://github.com/AguaClara-Reach/aguaclara ; revisión estudiada 9bfaaa4e33550382e060ff0e467d9794faea76c8. Gate A0 interno: 360/360 comprobaciones de investigación y 131/131 de auditoría, no validación física.
-- Base de alcance: conversación con M. Yael Méndez (1 de enero de 2027). Licencia y publicación de documentos propios pendientes; no se reproducen documentos de terceros.
+- Base de alcance: conversación con M. Yael Méndez (1 de enero de 2027). Licencia de documentos propios: CC BY 4.0 (código y scripts: MIT), aprobada por Yael en el chat el 2027-01-01 13:54 CST («Todo»); publicación más allá de la visibilidad del repositorio, pendiente; no se reproducen documentos de terceros.
 
 **Responsabilidad:** especificación funcional preliminar para revisión del principal y profesionales guatemaltecos. No sustituye diseño, inspección, permisos ni certificación. No se ha instalado, comprado, vendido o contactado a terceros.

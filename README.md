@@ -35,7 +35,10 @@ Do not assume that a filter, clear water, an installed pump, or a completed chec
 - [🌪️ Research lane: from curiosity to evidence](research/README.md)
 - [Scientific source registry, including pinned code revisions](research/sources.json)
 
-The goal is a reusable, forkable learning resource. Site-specific measurements and authorization must be established independently by each community. Do not publish identifying household or child data, credentials, precise private locations or unredacted lab reports. Publication and license choice await the principal's review.
+The goal is a reusable, forkable learning resource. Site-specific measurements and authorization must be established independently by each community. Do not publish identifying household or child data, credentials, precise private locations or unredacted lab reports. Repository visibility was approved on 2027-01-01 ([receipt](docs/sede/visibility-receipt.md)); any wider release still awaits the principal's review.
+
+### License
+License for original material (approved by Yael in chat, 2027-01-01 13:54 CST («Todo»)): documentation, specifications, templates, pilot records and research text are [CC BY 4.0](LICENSE); original code and scripts (`*.py` under `research/`) are [MIT](LICENSE-CODE), © 2027 Lutheran Institute · Yæl Méndez · #opensourceware. Third-party manuals, publications and upstream code (AguaClara and the sources in [research/sources.json](research/sources.json)) are not included and keep their own licenses. A license grants copying rights only; it is not an authorization to operate, install or use anything in the real world.
 
 ### References
 - [WHO: Guidelines for drinking-water quality, small water supplies (2024)](https://www.who.int/publications/i/item/9789240088740)
